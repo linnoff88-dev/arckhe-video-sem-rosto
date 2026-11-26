@@ -1,4 +1,4 @@
-"""Vídeo longo sem rosto (modelo). Tempos = segundos da narração (words.json).
+"""Vídeo longo sem rosto (modelo). Tempos = segundos da narraçêo (words.json).
 ROUTINE: cream/dark alternate every scene; orange statement card ~1/min; real GitHub/news screencasts in browser frames;
 telas ilustradas do app (pieces.py) for in-app features; 3D clay hero per idea; karaoke caption pill."""
 import sys, os; sys.path.insert(0, os.path.expanduser("~/.claude/skills/video-sem-rosto/scripts"))

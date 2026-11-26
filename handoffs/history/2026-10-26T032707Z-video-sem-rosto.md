@@ -1,7 +1,7 @@
 # Handoff — 2026-10-26 — video-sem-rosto: kit de vídeo sem rosto publicado (repo, guia, portal, Telegram); PRO pendente
 
 ## Projeto e escopo
-Raiz `~/projetos/video-sem-rosto` (inematds/video-sem-rosto, público). Pedido do Nei (25/10): a partir de um kit de terceiro de "faceless video", criar repo, configurar tudo, README completo, publicar no INEMA.VIDEOS e no portal, e dizer onde é útil nos nossos projetos. Sessão aberta no `~/projetos/wifi`.
+Raiz `~/projetos/video-sem-rosto` (inematds/video-sem-rosto, público). Pedido do Nei (25/10): a partir de um kit de terceiro de "faceless video", criar repo, configurar tudo, README completo, publicar no INEMA.VIDEOS e no portal, e dizer onde é útil nos nossos projetos. Sessêo aberta no `~/projetos/wifi`.
 
 ## Objetivo atual
 Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto = `publica.sh "video-sem-rosto"` rodado com o item em `projetos.json`/`base.json`.
@@ -13,20 +13,20 @@ Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto
 - [confirmed] Portal: projeto em communityProjects + projectUpdatesData + EN/ES id 10165 + feeds-i18n — evidência: commit 493da6d no NeiMaldaner/portal (feito em worktree)
 - [confirmed] INEMA.VIDEOS tópico 4987, MENU msg 5006 — evidência: saída do postar_topico.py
 
-## Proposto / tentado, não confirmado
+## Proposto / tentado, nêo confirmado
 - nenhum
 
 ## Decisões
 - Sem fonte do kit original em nada — regra feedback-projeto-sem-fonte.
-- ElevenLabs e OpenRouter removidos; voz/whisper locais — regra de nenhuma API sem autorização.
-- Whoosh desligado por padrão (FV_WHOOSH=1 liga) — regra D7 do inema-design.
-- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "Cinema com IA" de outra sessão sem commit desde 25/10 01:27.
+- ElevenLabs e OpenRouter removidos; voz/whisper locais — regra de nenhuma API sem autorizaçêo.
+- Whoosh desligado por padrêo (FV_WHOOSH=1 liga) — regra D7 do inema-design.
+- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "Cinema com IA" de outra sessêo sem commit desde 25/10 01:27.
 
-## Não fazer (restrições e travas)
-- Não rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote Cinema com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
-- Não citar o autor/site de origem do kit — fonte: `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/feedback_projeto_sem_fonte.md`
-- Não usar ElevenLabs/OpenRouter/qualquer API sem autorização — fonte: `CLAUDE.md`
-- Não consultar Vercel — fonte: `~/.claude/CLAUDE.md`
+## Nêo fazer (restrições e travas)
+- Nêo rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote Cinema com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
+- Nêo citar o autor/site de origem do kit — fonte: `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/feedback_projeto_sem_fonte.md`
+- Nêo usar ElevenLabs/OpenRouter/qualquer API sem autorizaçêo — fonte: `CLAUDE.md`
+- Nêo consultar Vercel — fonte: `~/.claude/CLAUDE.md`
 
 ## Arquivos alterados
 - `SKILL.md`, `PROFILE.md`, `README.md`, `README.en.md`, `README.es.md`, `setup.sh`, `scripts/*`, `templates/*`, `guia/**`, `capa/capa.png`, `.github/workflows/pages.yml`, `CLAUDE.md`, `CHANGELOG.md`, `FALHAS.md`
@@ -36,14 +36,14 @@ Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto
 - `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/project_video_sem_rosto.md` — estado do projeto
 - `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/MEMORY.md` — linha de índice
 
-## Verificação
+## Verificaçêo
 - Rodado: `bash setup.sh` → SELFTEST PASS (também com FV_VOICE=caminho .wav)
 - Rodado: `python3 scripts/tts.py <job>` → 6/6 frases, semelhança média 0,932
 - Rodado: `scripts/qc.py` no teste → todos OK
 - Rodado: `npm test` no worktree do portal → 13 pass, 0 fail
-- Não rodado: `publica.sh` / build do content-base — travado pelo portal sujo
+- Nêo rodado: `publica.sh` / build do content-base — travado pelo portal sujo
 
-## Estado em execução
+## Estado em execuçêo
 - Processos em segundo plano: nenhum
 - Servidores / portas: nenhum
 - Worktrees / branches abertos: nenhum (worktree do portal removida)
@@ -53,9 +53,9 @@ Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto
 - Adiado: PRO do video-sem-rosto — depende da resposta acima
 
 ## Pela metade
-- PRO — parou em: portal publicado, publica.sh não rodado — falta: enrichment `projeto:video-sem-rosto-guia` + `publica.sh`
+- PRO — parou em: portal publicado, publica.sh nêo rodado — falta: enrichment `projeto:video-sem-rosto-guia` + `publica.sh`
 
-## Próxima ação exata
+## Próxima açêo exata
 Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado: classificar `projeto:video-sem-rosto-guia` no `~/projetos/inemapro-mono/packages/content-base/enrichment.json` e rodar `bash ~/.claude/skills/atualiza-portal/scripts/publica.sh "video-sem-rosto"`.
 
 ## Mapa de retomada
@@ -66,17 +66,17 @@ Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado
 
 ## Perguntas-teste
 1. Qual é a tarefa atual e o critério de pronto? → publicar no PRO via publica.sh — fonte: `~/projetos/wifi/pendencias.md` — chave: `publica.sh`
-2. Qual foi a última decisão e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `Cinema com IA`
-3. O que não pode mudar? → não citar fonte do kit; sem API — fonte: `CLAUDE.md` — chave: `fonte`
+2. Qual foi a última decisêo e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `Cinema com IA`
+3. O que nêo pode mudar? → nêo citar fonte do kit; sem API — fonte: `CLAUDE.md` — chave: `fonte`
 4. O que está pela metade? → PRO (inemabuscas + inemapro-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
-5. Qual é a próxima ação, por quê, e precisa de aprovação? → enrichment + publica.sh depois da resposta do Nei sobre o lote — fonte: `~/projetos/wifi/pendencias.md` — chave: `enrichment`
+5. Qual é a próxima açêo, por quê, e precisa de aprovaçêo? → enrichment + publica.sh depois da resposta do Nei sobre o lote — fonte: `~/projetos/wifi/pendencias.md` — chave: `enrichment`
 
 ## Checagem de compartilhamento
 - Sem segredos, tokens, cookies, dados pessoais ou endpoints privados: sim
 
 
 <!-- handoff-estado:inicio -->
-## Estado gravado pelo script (não editar)
+## Estado gravado pelo script (nêo editar)
 
 Gravado por handoff-grava.py no momento do handoff. `--conferir` compara com o projeto agora.
 
@@ -102,7 +102,7 @@ Gravado por handoff-grava.py no momento do handoff. `--conferir` compara com o p
 ### Repo do trabalho: /home/nmaldaner/projetos/portal
 - commit: 5c074ebe88871f4cbb8bef64742df350a654f059 · branch: main
 - arquivos sujos: 6
-- impressão de todos os sujos: 788b4ccc96c4fe9b
+- impressêo de todos os sujos: 788b4ccc96c4fe9b
 - `next-env.d.ts` · sha256:1862ac4bbbc5 · sujo
 - `src/components/Portal.tsx` · sha256:2aab4d8ede3d · sujo
 - `src/data/courses.data.json` · sha256:f07c75e116b4 · sujo

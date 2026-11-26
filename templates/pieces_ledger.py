@@ -1,4 +1,4 @@
-"""LOOK 3 "ledger" pieces (cara de notas de versão). Use with Video(..., look="ledger"); bgs "paper" | "navy" | "lime".
+"""LOOK 3 "ledger" pieces (cara de notas de versêo). Use with Video(..., look="ledger"); bgs "paper" | "navy" | "lime".
 All times are absolute voiceover seconds. dark=True when the scene bg is navy.
 Palette: NAVY #0d1330, PAPER #f3efe6, LIME #d4ff3a, MERGE purple #8250df. Fonts: Space Grotesk / IBM Plex Mono / Instrument Serif."""
 from fv import *
@@ -176,7 +176,7 @@ def cost_prompt(tool, cost, at, x, y, w=760, limit=None, dark=False):
              f"<span class='slam' style='--at:{ms(at + .6)};font:700 44px {MONO};background:{LIME};color:{NAVY};padding:4px 16px;border-radius:10px'>{_h.escape(cost)}</span></div>{lim}"
              f"<div style='display:flex;gap:16px;margin-top:26px'><div style='flex:1;text-align:center;font:700 26px {SG};padding:16px;border-radius:12px;background:{NAVY if not dark else LIME};color:{LIME if not dark else NAVY}'>Allow</div>"
              f"<div style='flex:1;text-align:center;font:700 26px {SG};padding:16px;border-radius:12px;border:2px solid currentColor;opacity:.6'>Deny</div></div>")
-    return panel(inner, at, x, y, w, title="App · aprovação de ferramenta", dark=dark)
+    return panel(inner, at, x, y, w, title="App · aprovaçêo de ferramenta", dark=dark)
 
 
 def gauge(label, pct, at, w=560, dark=False):

@@ -1,6 +1,6 @@
 #!/bin/bash
-# video-sem-rosto — instalação única. Tem que terminar com "SELFTEST PASS".
-# Não instala nada global: cria .venv dentro do repo e liga a skill em ~/.claude/skills/video-sem-rosto.
+# video-sem-rosto — instalaçêo única. Tem que terminar com "SELFTEST PASS".
+# Nêo instala nada global: cria .venv dentro do repo e liga a skill em ~/.claude/skills/video-sem-rosto.
 set -e
 DIR="$(cd "$(dirname "$0")" && pwd)"
 command -v python3 >/dev/null || { echo "Falta Python 3"; exit 1; }
@@ -19,7 +19,7 @@ CB="${CHATTERBOX_PYTHON:-$HOME/miniconda3/envs/chatterbox/bin/python3}"
 VOICE="${FV_VOICE:-nei}"
 case "$VOICE" in *.wav) REF="$VOICE" ;; *) REF="${FV_VOICE_DIR:-$HOME/projetos/timesmkt3/media/voice-refs}/$VOICE.wav" ;; esac
 for f in "$VOX/chatterbox_tts_worker.py" "$VOX/venv/bin/python" "$CB" "$REF"; do
-  [ -e "$f" ] || { echo "Falta: $f (ver README › Instalação; voz própria: export FV_VOICE=/caminho/voz.wav)"; exit 1; }
+  [ -e "$f" ] || { echo "Falta: $f (ver README › Instalaçêo; voz própria: export FV_VOICE=/caminho/voz.wav)"; exit 1; }
 done
 "$VOX/venv/bin/python" -c "import faster_whisper, soundfile" || { echo "faster-whisper ausente no venv do inemavox"; exit 1; }
 

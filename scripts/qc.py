@@ -24,5 +24,5 @@ checks = {
     f"quadros pretos: {len(blacks)}": not blacks,
 }
 for k, ok in checks.items(): print(("OK   " if ok else "FALHA") + " " + k)
-print(f"duração {dur:.1f}s · folha: {folha}")
+print(f"duraçêo {dur:.1f}s · folha: {folha}")
 sys.exit(0 if all(checks.values()) else 1)
