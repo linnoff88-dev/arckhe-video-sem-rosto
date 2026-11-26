@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>video-sem-rosto — explainer video with no camera and no avatar</title>
 <meta name="description" content="A kit for Claude Code to make 16:9 explainer videos with no camera and no avatar: research, approved script, local voice, real screenshots and motion design in 1080p60.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/video-sem-rosto/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/video-sem-rosto/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/video-sem-rosto/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -108,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🎬</span> video-sem-rosto</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -120,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/video-sem-rosto" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/video-sem-rosto" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,7 +133,7 @@
       <p class="lead">You hand over the link to a tool. The agent researches it and writes the script, you approve it, and every sentence becomes a scene with a real screenshot, a 3D image and word-by-word captions.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/video-sem-rosto" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/video-sem-rosto" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="video-sem-rosto banner: explainer video with no camera and no avatar"></figure>
@@ -142,7 +142,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
-  <p>video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal explainer videos without recording anything: no camera, no avatar. It is for anyone who wants to explain a tool, a repository or a piece of news on video without appearing on screen and without paying for a voice service. The voice is generated on your computer with a cloned voice, and the scenes show the real web page, 3D images and synchronized captions. To use it, you need Claude Code, ffmpeg, Python and inemavox (which handles the voice and transcription) running on your machine.</p>
+  <p>video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal explainer videos without recording anything: no camera, no avatar. It is for anyone who wants to explain a tool, a repository or a piece of news on video without appearing on screen and without paying for a voice service. The voice is generated on your computer with a cloned voice, and the scenes show the real web page, 3D images and synchronized captions. To use it, you need Claude Code, ffmpeg, Python and ARCKHÉvox (which handles the voice and transcription) running on your machine.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -172,8 +172,8 @@
     <span>QC</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>3 looks</h3><p><strong>reel</strong> (paper ↔ black, chips, 3D), <strong>cinema</strong> (real image first, letterbox) and <strong>ledger</strong> (release notes, counters). Alternate between videos.</p></div>
-    <div class="card"><h3>INEMA theme</h3><p>Black <code>#0c0c10</code>, light paper, yellow <code>#FACC15</code>, Sora headings and Inter body text, applied across all three looks. <code>FV_THEME=original</code> returns to the cream/orange palette.</p></div>
+    <div class="card"><h3>3 looks</h3><p><strong>reel</strong> (paper ↔ black, chips, 3D), <strong>cARCKHÉ</strong> (real image first, letterbox) and <strong>ledger</strong> (release notes, counters). Alternate between videos.</p></div>
+    <div class="card"><h3>ARCKHÉ theme</h3><p>Black <code>#0c0c10</code>, light paper, yellow <code>#FACC15</code>, Sora headings and Inter body text, applied across all three looks. <code>FV_THEME=original</code> returns to the cream/orange palette.</p></div>
     <div class="card"><h3>Clean sound</h3><p>Just the voice, at −14 LUFS, plus an optional quiet music bed. No whoosh on the cuts (<code>FV_WHOOSH=1</code> turns it on, if you want it).</p></div>
   </div>
 </div></section>
@@ -185,8 +185,8 @@
   <div class="grid g3">
     <div class="card"><h3>Python 3 + ffmpeg</h3><p>Scene engine and video encoding.</p><pre><span class="c"># Ubuntu</span>
 <span class="k">sudo apt install</span> python3-venv ffmpeg</pre></div>
-    <div class="card"><h3>inemavox (voice and transcription)</h3><p>An open INEMA project that provides the Chatterbox worker and a <code>venv</code> with faster-whisper. The kit uses both by path (<code>INEMAVOX_DIR</code> changes the location).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/inemavox</span> ~/projetos/inemavox
-<span class="k">cd</span> ~/projetos/inemavox && <span class="k">python3 -m venv</span> venv
+    <div class="card"><h3>ARCKHÉvox (voice and transcription)</h3><p>An open ARCKHÉ project that provides the Chatterbox worker and a <code>venv</code> with faster-whisper. The kit uses both by path (<code>ARCKHÉVOX_DIR</code> changes the location).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ARCKHÉvox</span> ~/projetos/ARCKHÉvox
+<span class="k">cd</span> ~/projetos/ARCKHÉvox && <span class="k">python3 -m venv</span> venv
 venv/bin/pip install faster-whisper soundfile numpy</pre></div>
     <div class="card"><h3>Chatterbox (generates the voice)</h3><p>An open voice model that clones a voice from a short audio clip. It runs in its own conda environment (<code>CHATTERBOX_PYTHON</code> changes the path).</p><pre><span class="c"># Miniconda (if you don't have it): https://docs.anaconda.com/miniconda/ — installs in ~/miniconda3</span>
 <span class="c"># elsewhere: export CHATTERBOX_PYTHON=.../envs/chatterbox/bin/python3</span>
@@ -198,7 +198,7 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
     <div class="card"><h3>Codex CLI (optional)</h3><p>Generates the 3D images through your ChatGPT subscription (no API): <code>npm i -g @openai/codex</code> and <code>codex login</code>. Without it: <code>FV_IMG=flux</code> if you have a local flux2-klein server, or make the video with just screenshots, logos and icons.</p><pre><span class="k">codex</span> login</pre></div>
     <div class="card"><h3>GPU (recommended)</h3><p>Voice and Whisper run much faster on a GPU; both fall back to CPU if needed.</p><pre><span class="k">nvidia-smi</span></pre></div>
   </div>
-  <div class="card" style="margin-top:18px"><h3>Terms used in the guide</h3><p><strong>Whisper</strong>: a model that transcribes speech; here it listens to each sentence to measure whether it came out right and to mark the timing of each word. <strong>LUFS</strong>: a measure of perceived loudness; −14 is the YouTube standard. <strong>Contact sheet (stills)</strong>: one image with several frames from the video, to check everything at once. <strong>Look</strong>: the video's visual style — <em>reel</em> (default), <em>cinema</em> (full-screen real image, cinematic black bars) or <em>ledger</em> (release-notes look); choose it with <code>Video(job, look="cinema")</code>. <strong>flux2-klein</strong>: an image generator that runs locally; the kit calls it at <code>localhost:8000</code> (<code>FV_FLUX_URL</code>) only if you have that server.</p><p>On the first run, Whisper large-v3 (~3 GB) and Chatterbox download the model weights. If Playwright complains about a system library: <code>sudo .venv/bin/python -m playwright install-deps chromium</code>.</p></div>
+  <div class="card" style="margin-top:18px"><h3>Terms used in the guide</h3><p><strong>Whisper</strong>: a model that transcribes speech; here it listens to each sentence to measure whether it came out right and to mark the timing of each word. <strong>LUFS</strong>: a measure of perceived loudness; −14 is the YouTube standard. <strong>Contact sheet (stills)</strong>: one image with several frames from the video, to check everything at once. <strong>Look</strong>: the video's visual style — <em>reel</em> (default), <em>cARCKHÉ</em> (full-screen real image, cARCKHÉtic black bars) or <em>ledger</em> (release-notes look); choose it with <code>Video(job, look="cARCKHÉ")</code>. <strong>flux2-klein</strong>: an image generator that runs locally; the kit calls it at <code>localhost:8000</code> (<code>FV_FLUX_URL</code>) only if you have that server.</p><p>On the first run, Whisper large-v3 (~3 GB) and Chatterbox download the model weights. If Playwright complains about a system library: <code>sudo .venv/bin/python -m playwright install-deps chromium</code>.</p></div>
 </div></section>
 
 <section id="guia"><div class="wrap">
@@ -209,13 +209,13 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Clone and install</h3>
     <p>Creates the project's <code>.venv</code> (Playwright + Pillow), checks voice and Whisper, and links the skill at <code>~/.claude/skills/video-sem-rosto</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/video-sem-rosto</span> ~/projetos/video-sem-rosto
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/video-sem-rosto</span> ~/projetos/video-sem-rosto
 <span class="k">cd</span> ~/projetos/video-sem-rosto && <span class="k">bash setup.sh</span>   <span class="c"># must end with SELFTEST PASS</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Adjust the profile</h3>
-    <p><code>PROFILE.md</code> holds voice, call to action, visuals and banned words; the skill reads it before every video. It ships with the INEMA profile (call to action for inema.club, publishing through yt-pubx, bot notifications): swap the name, call to action, channel and rules for your own. The publishing steps in <code>SKILL.md</code> that mention INEMA tools are optional.</p>
+    <p><code>PROFILE.md</code> holds voice, call to action, visuals and banned words; the skill reads it before every video. It ships with the ARCKHÉ profile (call to action for ARCKHÉ AI, publishing through yt-pubx, bot notifications): swap the name, call to action, channel and rules for your own. The publishing steps in <code>SKILL.md</code> that mention ARCKHÉ tools are optional.</p>
 <pre><span class="k">nano</span> PROFILE.md   <span class="c"># your name, your voice, your call to action (~3:00 and at the end), your channel</span></pre>
   </div></div>
 
@@ -227,7 +227,7 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>By hand: video folder and voice with per-word timing</h3>
-    <p>To run without the agent, start from the ~40 s example (it carries the INEMA brand in the scene text: change it in <code>job.py</code>). <code>tts.py</code> reads <code>$P/script.txt</code> and generates <code>vo.mp3</code>, <code>words.json</code> and <code>vo_qc.json</code> (similarity of each sentence).</p>
+    <p>To run without the agent, start from the ~40 s example (it carries the ARCKHÉ brand in the scene text: change it in <code>job.py</code>). <code>tts.py</code> reads <code>$P/script.txt</code> and generates <code>vo.mp3</code>, <code>words.json</code> and <code>vo_qc.json</code> (similarity of each sentence).</p>
 <pre>P=~/videos/teste; <span class="k">mkdir -p</span> $P/{img,cap}
 <span class="k">cp</span> templates/exemplo_30s.py $P/job.py && <span class="k">cp</span> templates/exemplo_30s.txt $P/script.txt
 <span class="k">python3</span> scripts/tts.py $P   <span class="c"># uses FV_VOICE; FV_LANG=pt</span></pre>
@@ -237,7 +237,7 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
     <h3>3D images and screenshots (in parallel)</h3>
     <p><code>c_</code> = light background, <code>d_</code> = dark; one object per image. The screenshot returns a <code>.json</code> with the box of each requested text.</p>
 <pre><span class="k">python3</span> scripts/images.py $P/img d_clap=<span class="s">"a film clapperboard beside an empty tripod"</span> d_monitor=<span class="s">"a widescreen monitor with a play button"</span>
-TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python scripts/capture.py <span class="s">https://github.com/inematds/yt-pubx</span> $P/cap/gh.png <span class="s">"README"</span></pre>
+TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python scripts/capture.py <span class="s">https://github.com/linnoff88-dev/yt-pubx</span> $P/cap/gh.png <span class="s">"README"</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
@@ -257,7 +257,7 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
 <section id="exemplos"><div class="wrap">
   <span class="chip">Examples</span>
   <h2>Two videos made with the kit, in two looks</h2>
-  <p class="sub">Local voice, INEMA theme, 1080p60, −14.3 LUFS. <a href="https://github.com/inematds/video-sem-rosto/releases/tag/v1.0.1" target="_blank" rel="noopener">Download both in 1080p60 from release 1.0.1</a>.</p>
+  <p class="sub">Local voice, ARCKHÉ theme, 1080p60, −14.3 LUFS. <a href="https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1" target="_blank" rel="noopener">Download both in 1080p60 from release 1.0.1</a>.</p>
   <div class="ex" style="margin-bottom:22px">
     <figure><video controls preload="none" playsinline poster="../assets/exemplo-reel.jpg" aria-label="Example video 1" style="width:100%;display:block;aspect-ratio:16/9;background:#000"><source src="../assets/exemplo-reel.mp4" type="video/mp4"></video><figcaption>Example 1 · <strong>reel</strong> look (default): the kit itself in ~40 s — paper ↔ black, 3D render, chips and karaoke captions (narration in Portuguese).</figcaption></figure>
     <figure><video controls preload="none" playsinline poster="../assets/exemplo-ledger.jpg" aria-label="Example video 2" style="width:100%;display:block;aspect-ratio:16/9;background:#000"><source src="../assets/exemplo-ledger.mp4" type="video/mp4"></video><figcaption>Example 2 · <strong>ledger</strong> look: yt-pubx in ~35 s — terminal, changelog list, numbered steps and terminal-style captions (narration in Portuguese).</figcaption></figure>
@@ -272,8 +272,8 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>What comes next</h2>
-  <p class="sub">The kit already makes the whole video. The next steps are about integrating with what INEMA already uses.</p>
-  <div class="phase"><div class="tag">1.0 · done</div><div class="d"><strong>Working kit</strong><span>Verified local voice, INEMA theme, 3 looks, QC, 40 s example, setup with self-test.</span></div></div>
+  <p class="sub">The kit already makes the whole video. The next steps are about integrating with what ARCKHÉ already uses.</p>
+  <div class="phase"><div class="tag">1.0 · done</div><div class="d"><strong>Working kit</strong><span>Verified local voice, ARCKHÉ theme, 3 looks, QC, 40 s example, setup with self-test.</span></div></div>
   <div class="phase"><div class="tag">next</div><div class="d"><strong>Thumbs and description in a script</strong><span>Today the agent makes the thumbs and the description with chapters following SKILL.md; the next step is a script that does this on its own.</span></div></div>
   <div class="phase"><div class="tag">later</div><div class="d"><strong>EN/ES in one command</strong><span>Translate <code>script.txt</code>, generate the voice with <code>FV_LANG=en|es</code> and reuse the scenes.</span></div></div>
 </div></section>
@@ -282,8 +282,8 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Chatterbox + local Whisper</div><div class="pill">Playwright + ffmpeg</div>
     <p style="margin-top:18px">video-sem-rosto · video with no camera and no avatar ·
-      <a href="https://github.com/inematds/video-sem-rosto">inematds/video-sem-rosto</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/video-sem-rosto">linnoff88-dev/video-sem-rosto</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

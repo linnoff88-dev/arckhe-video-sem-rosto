@@ -8,4 +8,4 @@ Depois ele publica no canal que você escolher: público, nêo listado, privado 
 
 Tudo roda na sua máquina, pela assinatura, sem chave de API de modelo.
 
-O yt-pubx é aberto, e o passo a passo está no inema.club.
+O yt-pubx é aberto, e o passo a passo está no ARCKHÉ AI.

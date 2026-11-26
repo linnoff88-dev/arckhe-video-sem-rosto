@@ -3,16 +3,16 @@ Uso: python3 tts.py <job_dir>   (lê <job>/script.txt -> vo.mp3, words.json [[pa
 
 Como funciona:
   1. Divide o roteiro em batidas (linha em branco) e frases (≤ 160 caracteres).
-  2. Chatterbox (inemavox, GPU) gera cada frase com a voz clonada de FV_VOICE (padrêo: nei).
+  2. Chatterbox (ARCKHÉvox, GPU) gera cada frase com a voz clonada de FV_VOICE (padrêo: nei).
   3. Whisper large-v3 local ouve cada frase, mede a semelhança com o texto e dá o tempo de cada palavra.
      Frase abaixo de FV_MIN_SIM (0,80) é gerada de novo (até 2 vezes); se continuar ruim, para com erro.
   4. Junta tudo com pausas (0,28 s entre frases, 0,55 s entre batidas) e grava vo.mp3 + words.json.
 Variáveis: FV_VOICE (nome em FV_VOICE_DIR ou caminho.wav) · FV_VOICE_DIR · FV_LANG (pt) · FV_ATEMPO (1.0; máx. 1.15) ·
-           FV_CFG / FV_EXAG (0.6/0.6) · CHATTERBOX_PYTHON · INEMAVOX_DIR."""
+           FV_CFG / FV_EXAG (0.6/0.6) · CHATTERBOX_PYTHON · ARCKHÉVOX_DIR."""
 import sys, os, json, re, subprocess, tempfile, shutil
 
 HOME = os.path.expanduser("~")
-VOX = os.environ.get("INEMAVOX_DIR", os.path.join(HOME, "projetos/inemavox"))
+VOX = os.environ.get("ARCKHÉVOX_DIR", os.path.join(HOME, "projetos/ARCKHÉvox"))
 CB_PY = os.environ.get("CHATTERBOX_PYTHON", os.path.join(HOME, "miniconda3/envs/chatterbox/bin/python3"))
 VOX_PY = os.path.join(VOX, "venv/bin/python")
 REFS = os.environ.get("FV_VOICE_DIR", os.path.join(HOME, "projetos/timesmkt3/media/voice-refs"))

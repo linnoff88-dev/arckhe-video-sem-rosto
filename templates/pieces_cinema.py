@@ -1,4 +1,4 @@
-"""LOOK 2 "cinema" pieces — footage-first (imagem real primeiro). Use with Video(..., look="cinema").
+"""LOOK 2 "cARCKHÉ" pieces — footage-first (imagem real primeiro). Use with Video(..., look="cARCKHÉ").
 Backgrounds: "film" (black, under full-bleed footage), "warm" (graphite + amber glow), "ink" (cool graphite).
 Type: Fraunces serif display (_word_ = amber italic), JetBrains Mono labels, Inter Tight body. No pills, no clay renders.
 All times absolute seconds. Every footage use: short (≈3–8 s), credited, muted under the voiceover."""

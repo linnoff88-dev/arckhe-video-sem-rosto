@@ -8,7 +8,7 @@ v = Video(J, "exemplo-ytpubx-ledger", look="ledger")
 
 # 1 nome da ferramenta
 v.scene(0, 6.2, "navy",
-    mono("GitHub · inematds/yt-pubx", 0.05, 110, 90, dark=True)
+    mono("GitHub · linnoff88-dev/yt-pubx", 0.05, 110, 90, dark=True)
     + version("yt-pubx", 0.1, 110, 190, size=200, dark=True)
     + lhead("Publica no YouTube com *um comando*", 1.7, y=520, size=92, dark=True, per_word=[1.78, 3.0, 3.22, 3.52, 3.94, 4.08]))
 
@@ -36,9 +36,9 @@ v.scene(23.6, 29.7, "paper",
 
 # 6 chamada
 v.scene(29.7, 35.4, "navy",
-    lhead("Passo a passo no *inema.club*", 29.8, y=110, size=92, dark=True)
+    lhead("Passo a passo no *ARCKHÉ AI*", 29.8, y=110, size=92, dark=True)
     + mono("Projeto aberto · GitHub", 30.8, 110, 260, dark=True)
-    + browser(C("guia.png"), 30.2, 700, 330, 1100, 560, url="inematds.github.io/yt-pubx/guia/", scroll=[(31.5, 0), (34.5, 700)]))
+    + browser(C("guia.png"), 30.2, 700, 330, 1100, 560, url="linnoff88-dev.github.io/arckhe-/guia/", scroll=[(31.5, 0), (34.5, 700)]))
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["stills"]: print(v.stills())

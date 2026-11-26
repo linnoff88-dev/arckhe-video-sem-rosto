@@ -1,6 +1,6 @@
 """video-sem-rosto — motor de motion design para vídeos 16:9 SEM ROSTO (sem câmera, sem avatar).
 
-Tema padrêo "inema" (FV_THEME=inema): cenas alternando PAPEL claro e PRETO #0c0c10, cartêo AMARELO #FACC15 de
+Tema padrêo "ARCKHÉ" (FV_THEME=ARCKHÉ): cenas alternando PAPEL claro e PRETO #0c0c10, cartêo AMARELO #FACC15 de
 afirmaçêo ~1x por minuto; títulos em Sora 800 com UMA palavra-chave em destaque (amarelo no escuro, marca-texto no
 claro); render 3D por ideia; pílula de contexto com a origem; chips que entram a cada batida falada; print real do
 site numa janela de navegador com zoom + carimbo; legenda karaokê escura embaixo (falada = branco, atual = amarelo,
@@ -20,11 +20,11 @@ SKILL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(SKILL, "cache")
 W, H = 1920, 1080
 FPS = int(os.environ.get("FV_FPS", 60))
-THEME = os.environ.get("FV_THEME", "inema")
+THEME = os.environ.get("FV_THEME", "ARCKHÉ")
 INK, CREAM, DARK, ORANGE, GREY = "#16110f", "#efe8df", "#1b1513", "#e2622b", "#a59d95"
 ON_ACC = "#fff"                      # letra sobre o acento
 CAP_BG, CAP_SPOKEN = "#fff", "#16110f"
-if THEME == "inema":
+if THEME == "ARCKHÉ":
     INK, CREAM, DARK, ORANGE, GREY = "#0c0c10", "#f2f1ec", "#0c0c10", "#FACC15", "#8b8b94"
     ON_ACC = "#1a1206"
     CAP_BG, CAP_SPOKEN = "#0c0c10", "#ffffff"
@@ -270,9 +270,9 @@ def reviews_wall(at, dur, x=110, y=170, w=1700, h=690, cols=2, start_idx=0, spee
 
 def offer_page(at, x=260, y=120, w=1400, h=760, scroll=None, img=None):
     """Print real da página da sua oferta (assets/proof/offer_page.png, ou img=) rolando numa janela de navegador.
-    URL na barra = FV_OFFER_URL (padrêo inema.club)."""
+    URL na barra = FV_OFFER_URL (padrêo ARCKHÉ AI)."""
     return browser(img or os.path.join(PROOF, "offer_page.png"), at, x, y, w, h, scroll=scroll or [(at + .6, 0), (at + 4, 1500)],
-                   url=os.environ.get("FV_OFFER_URL", "inema.club"), page_w=2800)
+                   url=os.environ.get("FV_OFFER_URL", "ARCKHÉ AI"), page_w=2800)
 
 
 # ----------------------------------------------------------------------------- captions
@@ -346,10 +346,10 @@ window.__ready = async () => { await document.fonts.ready; const vs = [...docume
   await Promise.all(vs.map(v => v.readyState >= 2 ? null : new Promise(r => { v.addEventListener('loadeddata', r, {once: true}); setTimeout(r, 8000); }))); };"""
 
 
-# ----------------------------------------------------------------------------- LOOK 2: "cinema" — para o vídeo nêo parecer
+# ----------------------------------------------------------------------------- LOOK 2: "cARCKHÉ" — para o vídeo nêo parecer
 # sempre o mesmo modelo. Footage-first, dark warm palette, serif display +
-# mono labels, subtitle captions (no pill), light-leak cuts, letterbox. Use Video(..., look="cinema") with bg "film" | "warm" | "ink".
-CINEMA_CSS = """
+# mono labels, subtitle captions (no pill), light-leak cuts, letterbox. Use Video(..., look="cARCKHÉ") with bg "film" | "warm" | "ink".
+CARCKHÉ_CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=block');
 .film{background:#060505} .warm{background:radial-gradient(ellipse at 70% 30%,#3b2a17 0%,#16110c 55%,#0b0907 100%)}
 .ink{background:radial-gradient(ellipse at 30% 70%,#1d1f24 0%,#0c0d10 70%)}
@@ -366,7 +366,7 @@ CINEMA_CSS = """
 """
 
 
-def captions_cinema(words, s, e, y=968):
+def captions_cARCKHÉ(words, s, e, y=968):
     """Subtitle-style captions: centred white serif-free text with soft shadow, words brighten as spoken; amber on numbers."""
     out = []
     chunks = caption_chunks(words, max_words=5)
@@ -427,8 +427,8 @@ def captions_ledger(words, s, e, x=110, y=950):
     return "".join(out)
 
 
-# ----------------------------------------------------------------------------- tema INEMA (padrêo)
-# Aplicado na página final de cada cena: troca as cores e fontes fixas do kit de base pelas do DESIGN.md INEMA
+# ----------------------------------------------------------------------------- tema ARCKHÉ (padrêo)
+# Aplicado na página final de cada cena: troca as cores e fontes fixas do kit de base pelas do DESIGN.md ARCKHÉ
 # (amarelo #FACC15, preto #0c0c10, títulos Sora, corpo Inter, código JetBrains Mono; sem serifa e sem condensada).
 _THEME_MAP = [
     ("#e2622b", "#FACC15"), ("#E2622B", "#FACC15"), ("rgba(226,98,43", "rgba(250,204,21"), ("#ee7a45", "#FDE047"),
@@ -454,7 +454,7 @@ _THEME_CSS = """
 def _sora(m):
     size = round(int(m.group(2)) * 0.8)       # Sora é mais larga que a condensada original
     return f"font:800 {size}px{m.group(3) or ''} Sora"
-def inema_theme(h):
+def ARCKHÉ_theme(h):
     for a, b in _THEME_MAP: h = h.replace(a, b)
     h = re.sub(r"font:(\d+) (\d+)px(/[\d.]+)? Anton", _sora, h)
     h = h.replace("Anton", "Sora")
@@ -485,12 +485,12 @@ class Video:
 
     def html(self, sc):
         h = self._html(sc)
-        return inema_theme(h) if THEME == "inema" else h
+        return ARCKHÉ_theme(h) if THEME == "ARCKHÉ" else h
 
     def _html(self, sc):
-        if self.look == "cinema":
-            cap = captions_cinema(self.words, sc["s"], sc["e"]) if sc["caps"] else ""
-            return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CINEMA_CSS}</style><style>{CSS}</style></head><body>"
+        if self.look == "cARCKHÉ":
+            cap = captions_cARCKHÉ(self.words, sc["s"], sc["e"]) if sc["caps"] else ""
+            return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CARCKHÉ_CSS}</style><style>{CSS}</style></head><body>"
                     f"<div class='stage {sc['bg']}'><div class='stage filmin' style='--at:{ms(sc['s'])}'>{sc['body']}</div>"
                     f"<div class='leak' style='--at:{ms(sc['s'] - 0.25)}'></div>{cap}</div><script>{SEEK_JS}</script></body></html>")
         if self.look == "ledger":
@@ -581,7 +581,7 @@ class Video:
         ins, flt, n = ["-i", silent, "-i", os.path.join(self.job, "vo.mp3")], [], 2
         flt.append(f"[1:a]{_loudnorm2(os.path.join(self.job, 'vo.mp3'))},aresample=48000,apad[vo]")
         mixes = ["[vo]"]
-        # Padrêo INEMA: sem som de movimento de tela (só voz + trilha baixa). FV_WHOOSH=1 liga o whoosh nos cortes.
+        # Padrêo ARCKHÉ: sem som de movimento de tela (só voz + trilha baixa). FV_WHOOSH=1 liga o whoosh nos cortes.
         cuts = [sc["s"] for sc in self.scenes[1:] if sc["whoosh"]] if os.environ.get("FV_WHOOSH") == "1" else []
         for k, t in enumerate(cuts):
             ins += ["-i", sfx]; d = int(max(0, t - 0.12) * 1000)

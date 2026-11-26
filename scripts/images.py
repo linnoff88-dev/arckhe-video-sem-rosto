@@ -1,7 +1,7 @@
 """Renders 3D de uma ideia por cena — Codex CLI image_gen pela ASSINATURA do ChatGPT (sem API).
 Uso: python3 images.py <pasta_saida> c_nome="objeto…" d_nome="objeto…"   (paralelo, pula o que já existe)
-c_ = fundo claro (papel), d_ = fundo escuro (preto INEMA). Cada prompt = SÓ o objeto; o estilo da casa é acrescentado aqui.
-FV_IMG=flux usa o flux2-klein local (inemaimg :8000) como reserva, quando o Codex estiver sem cota."""
+c_ = fundo claro (papel), d_ = fundo escuro (preto ARCKHÉ). Cada prompt = SÓ o objeto; o estilo da casa é acrescentado aqui.
+FV_IMG=flux usa o flux2-klein local (ARCKHÉimg :8000) como reserva, quando o Codex estiver sem cota."""
 import sys, os, json, base64, urllib.request, subprocess, tempfile, glob, concurrent.futures as cf
 
 STYLE = ("Premium 3D render, matte realistic materials, soft NEUTRAL white studio light (no yellow or orange colour cast), "
@@ -32,7 +32,7 @@ def gen_codex(p, text):
 
 
 def gen_flux(p, text):
-    """Reserva local: flux2-klein no inemaimg (http://localhost:8000). Ajuste FV_FLUX_URL se a porta mudar."""
+    """Reserva local: flux2-klein no ARCKHÉimg (http://localhost:8000). Ajuste FV_FLUX_URL se a porta mudar."""
     url = os.environ.get("FV_FLUX_URL", "http://localhost:8000/generate")
     body = json.dumps({"model": "flux2-klein", "prompt": text, "width": 1536, "height": 864, "steps": 4,
                        "guidance_scale": 1.0, "seed": 7}).encode()

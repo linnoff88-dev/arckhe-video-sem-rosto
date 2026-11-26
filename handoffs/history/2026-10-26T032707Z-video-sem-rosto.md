@@ -1,17 +1,17 @@
 # Handoff — 2026-10-26 — video-sem-rosto: kit de vídeo sem rosto publicado (repo, guia, portal, Telegram); PRO pendente
 
 ## Projeto e escopo
-Raiz `~/projetos/video-sem-rosto` (inematds/video-sem-rosto, público). Pedido do Nei (25/10): a partir de um kit de terceiro de "faceless video", criar repo, configurar tudo, README completo, publicar no INEMA.VIDEOS e no portal, e dizer onde é útil nos nossos projetos. Sessêo aberta no `~/projetos/wifi`.
+Raiz `~/projetos/video-sem-rosto` (linnoff88-dev/video-sem-rosto, público). Pedido do Nei (25/10): a partir de um kit de terceiro de "faceless video", criar repo, configurar tudo, README completo, publicar no ARCKHÉ.VIDEOS e no portal, e dizer onde é útil nos nossos projetos. Sessêo aberta no `~/projetos/wifi`.
 
 ## Objetivo atual
-Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto = `publica.sh "video-sem-rosto"` rodado com o item em `projetos.json`/`base.json`.
+Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — pronto = `publica.sh "video-sem-rosto"` rodado com o item em `projetos.json`/`base.json`.
 
 ## Estado aceito
-- [confirmed] Kit adaptado: voz local Chatterbox `nei` + Whisper local (`scripts/tts.py`, `scripts/_align.py`), tema INEMA e loudnorm 2 passadas (`scripts/fv.py`), imagens Codex/flux (`scripts/images.py`), `scripts/qc.py`, `setup.sh` com .venv — evidência: commit 535645b
+- [confirmed] Kit adaptado: voz local Chatterbox `nei` + Whisper local (`scripts/tts.py`, `scripts/_align.py`), tema ARCKHÉ e loudnorm 2 passadas (`scripts/fv.py`), imagens Codex/flux (`scripts/images.py`), `scripts/qc.py`, `setup.sh` com .venv — evidência: commit 535645b
 - [confirmed] Teste ~40 s renderizado e QC verde — evidência: teste: `python3 scripts/qc.py .../out/video-sem-rosto-teste.mp4` → todos OK (−14,3 LUFS); release v1.0.0 com o mp4
 - [confirmed] Guia PT/EN/ES no ar — evidência: urllib → 200 em /guia/, /guia/en/, /guia/es/; revisor independente 5 → 6 → 8 aprovado (`~/projetos/wifi/scripts/revisor-nota.py`)
 - [confirmed] Portal: projeto em communityProjects + projectUpdatesData + EN/ES id 10165 + feeds-i18n — evidência: commit 493da6d no NeiMaldaner/portal (feito em worktree)
-- [confirmed] INEMA.VIDEOS tópico 4987, MENU msg 5006 — evidência: saída do postar_topico.py
+- [confirmed] ARCKHÉ.VIDEOS tópico 4987, MENU msg 5006 — evidência: saída do postar_topico.py
 
 ## Proposto / tentado, nêo confirmado
 - nenhum
@@ -19,11 +19,11 @@ Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto
 ## Decisões
 - Sem fonte do kit original em nada — regra feedback-projeto-sem-fonte.
 - ElevenLabs e OpenRouter removidos; voz/whisper locais — regra de nenhuma API sem autorizaçêo.
-- Whoosh desligado por padrêo (FV_WHOOSH=1 liga) — regra D7 do inema-design.
-- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "Cinema com IA" de outra sessêo sem commit desde 25/10 01:27.
+- Whoosh desligado por padrêo (FV_WHOOSH=1 liga) — regra D7 do ARCKHÉ-design.
+- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "CARCKHÉ com IA" de outra sessêo sem commit desde 25/10 01:27.
 
 ## Nêo fazer (restrições e travas)
-- Nêo rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote Cinema com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
+- Nêo rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote CARCKHÉ com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
 - Nêo citar o autor/site de origem do kit — fonte: `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/feedback_projeto_sem_fonte.md`
 - Nêo usar ElevenLabs/OpenRouter/qualquer API sem autorizaçêo — fonte: `CLAUDE.md`
 - Nêo consultar Vercel — fonte: `~/.claude/CLAUDE.md`
@@ -49,14 +49,14 @@ Kit pronto e publicado. Falta só o PRO (inemabuscas + inemapro-mono) — pronto
 - Worktrees / branches abertos: nenhum (worktree do portal removida)
 
 ## Perguntas abertas e adiados
-- Aberta: o lote "Cinema com IA" (cursos 375+) em `~/projetos/portal` é do Nei? commitar, descartar ou esperar?
+- Aberta: o lote "CARCKHÉ com IA" (cursos 375+) em `~/projetos/portal` é do Nei? commitar, descartar ou esperar?
 - Adiado: PRO do video-sem-rosto — depende da resposta acima
 
 ## Pela metade
 - PRO — parou em: portal publicado, publica.sh nêo rodado — falta: enrichment `projeto:video-sem-rosto-guia` + `publica.sh`
 
 ## Próxima açêo exata
-Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado: classificar `projeto:video-sem-rosto-guia` no `~/projetos/inemapro-mono/packages/content-base/enrichment.json` e rodar `bash ~/.claude/skills/atualiza-portal/scripts/publica.sh "video-sem-rosto"`.
+Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado: classificar `projeto:video-sem-rosto-guia` no `~/projetos/ARCKHÉpro-mono/packages/content-base/enrichment.json` e rodar `bash ~/.claude/skills/atualiza-portal/scripts/publica.sh "video-sem-rosto"`.
 
 ## Mapa de retomada
 - `README.md` — o que o kit faz e onde usar
@@ -66,9 +66,9 @@ Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado
 
 ## Perguntas-teste
 1. Qual é a tarefa atual e o critério de pronto? → publicar no PRO via publica.sh — fonte: `~/projetos/wifi/pendencias.md` — chave: `publica.sh`
-2. Qual foi a última decisêo e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `Cinema com IA`
+2. Qual foi a última decisêo e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `CARCKHÉ com IA`
 3. O que nêo pode mudar? → nêo citar fonte do kit; sem API — fonte: `CLAUDE.md` — chave: `fonte`
-4. O que está pela metade? → PRO (inemabuscas + inemapro-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
+4. O que está pela metade? → PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
 5. Qual é a próxima açêo, por quê, e precisa de aprovaçêo? → enrichment + publica.sh depois da resposta do Nei sobre o lote — fonte: `~/projetos/wifi/pendencias.md` — chave: `enrichment`
 
 ## Checagem de compartilhamento

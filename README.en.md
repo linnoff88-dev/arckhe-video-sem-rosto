@@ -1,23 +1,23 @@
-[![video-sem-rosto](guia/assets/banner-en.jpg)](https://inematds.github.io/video-sem-rosto/guia/en/)
+[![video-sem-rosto](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal explainer videos without recording anything: no camera, no avatar. It is for anyone who wants to explain a tool, a repository or a piece of news on video without appearing on screen and without paying for a voice service. The voice is generated on your computer with a cloned voice, and the scenes show the real web page, 3D images and synced captions. To use it, you need Claude Code, ffmpeg, Python and inemavox (which handles the voice and transcription) running on your machine.
+video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal explainer videos without recording anything: no camera, no avatar. It is for anyone who wants to explain a tool, a repository or a piece of news on video without appearing on screen and without paying for a voice service. The voice is generated on your computer with a cloned voice, and the scenes show the real web page, 3D images and synced captions. To use it, you need Claude Code, ffmpeg, Python and ARCKHÉvox (which handles the voice and transcription) running on your machine.
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/video-sem-rosto/guia/en/** · Test video: [release 1.0.1](https://github.com/inematds/video-sem-rosto/releases/tag/v1.0.1)
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · Test video: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1)
 
 
 ## 🎬 Examples
 
 | Example 1 — reel look: the kit itself (~40 s) | Example 2 — ledger look: yt-pubx (~35 s) |
 |---|---|
-| [![Example 1 — reel look: the kit itself (~40 s)](guia/assets/exemplo-reel.jpg)](https://inematds.github.io/video-sem-rosto/guia/assets/exemplo-reel.mp4) | [![Example 2 — ledger look: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://inematds.github.io/video-sem-rosto/guia/assets/exemplo-ledger.mp4) |
+| [![Example 1 — reel look: the kit itself (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-reel.mp4) | [![Example 2 — ledger look: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-ledger.mp4) |
 
-Click the image to open the video (narration in Portuguese). In 1080p60: [release 1.0.1](https://github.com/inematds/video-sem-rosto/releases/tag/v1.0.1). Both come from `templates/exemplo_30s.py` and `templates/exemplo_ledger.py`.
+Click the image to open the video (narration in Portuguese). In 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1). Both come from `templates/exemplo_30s.py` and `templates/exemplo_ledger.py`.
 
 ---
 
@@ -25,9 +25,9 @@ Click the image to open the video (narration in Portuguese). In 1080p60: [releas
 The agent researches the official source, writes the script, you approve it, the voice is generated **on your machine** and each sentence becomes a motion-design scene: title, real screenshot of the site, 3D image and word-by-word caption, in 1080p at 60 frames per second.
 
 - 🎙️ **Local voice** (Chatterbox, cloned voice) with the timing of each word measured by local Whisper, **no paid API**.
-- 🎨 **INEMA theme**: black `#0c0c10`, light paper, yellow `#FACC15`, Sora headings, Inter body.
+- 🎨 **ARCKHÉ theme**: black `#0c0c10`, light paper, yellow `#FACC15`, Sora headings, Inter body.
 - 🖼️ **Real screenshots**: opens the page, finds the text the voice quotes and zooms in on it.
-- 🎬 **3 looks** (reel, cinema, ledger) so the videos don't all look the same.
+- 🎬 **3 looks** (reel, cARCKHÉ, ledger) so the videos don't all look the same.
 - ✅ **Gates**: script approved before the voice; a badly spoken sentence is regenerated; technical QC at the end.
 
 Included test: a ~40 s video about the kit itself (`templates/exemplo_30s.py`).
@@ -66,21 +66,21 @@ Prerequisites (`setup.sh` checks them and tells you what's missing):
 | What | What for | How to install |
 |---|---|---|
 | Python 3 + ffmpeg | engine and encoding | `sudo apt install python3-venv ffmpeg` |
-| [inemavox](https://github.com/inematds/inemavox) | Chatterbox worker + `venv` with faster-whisper (per-word timing) | `git clone https://github.com/inematds/inemavox ~/projetos/inemavox && cd ~/projetos/inemavox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
+| [ARCKHÉvox](https://github.com/linnoff88-dev/ARCKHÉvox) | Chatterbox worker + `venv` with faster-whisper (per-word timing) | `git clone https://github.com/linnoff88-dev/ARCKHÉvox ~/projetos/ARCKHÉvox && cd ~/projetos/ARCKHÉvox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
 | Chatterbox (conda `chatterbox`) | open model that clones a voice from a short audio clip (GPU recommended) | `conda create -n chatterbox python=3.11 -y && ~/miniconda3/envs/chatterbox/bin/pip install chatterbox-tts soundfile` |
 | Reference voice | the narrating voice: 10 s of clean speech, `.wav` 24 kHz mono | `ffmpeg -i gravacao.m4a -ss 2 -t 10 -ac 1 -ar 24000 ~/minha-voz.wav && export FV_VOICE=~/minha-voz.wav` |
 | Codex CLI logged in (optional) | 3D images via the ChatGPT subscription | `codex login` — without it, use only screenshots/logos or `FV_IMG=flux` if you have a local flux2-klein server |
 
-Different paths? `INEMAVOX_DIR`, `CHATTERBOX_PYTHON`, `FV_VOICE` (name in `FV_VOICE_DIR` or a `.wav` path). At INEMA, `FV_VOICE=nei` uses the voice already recorded in `~/projetos/timesmkt3/media/voice-refs/`.
+Different paths? `ARCKHÉVOX_DIR`, `CHATTERBOX_PYTHON`, `FV_VOICE` (name in `FV_VOICE_DIR` or a `.wav` path). At ARCKHÉ, `FV_VOICE=nei` uses the voice already recorded in `~/projetos/timesmkt3/media/voice-refs/`.
 
 ```bash
-git clone https://github.com/inematds/video-sem-rosto ~/projetos/video-sem-rosto
+git clone https://github.com/linnoff88-dev/video-sem-rosto ~/projetos/video-sem-rosto
 cd ~/projetos/video-sem-rosto
 bash setup.sh          # creates .venv, installs Playwright+Chromium, checks voice/Whisper, links the skill
                        # must end with: SELFTEST PASS
 ```
 
-Set the voice permanently in your shell (`echo 'export FV_VOICE=~/minha-voz.wav' >> ~/.bashrc`) and edit `PROFILE.md` (in Portuguese): it ships with the INEMA profile (call to action for inema.club, publishing via yt-pubx, bot notifications) — replace the name, call to action, channel and rules with your own. On the first run, Whisper large-v3 (~3 GB) and Chatterbox download their weights. If Playwright asks for system libraries: `sudo .venv/bin/python -m playwright install-deps chromium`.
+Set the voice permanently in your shell (`echo 'export FV_VOICE=~/minha-voz.wav' >> ~/.bashrc`) and edit `PROFILE.md` (in Portuguese): it ships with the ARCKHÉ profile (call to action for ARCKHÉ AI, publishing via yt-pubx, bot notifications) — replace the name, call to action, channel and rules with your own. On the first run, Whisper large-v3 (~3 GB) and Chatterbox download their weights. If Playwright asks for system libraries: `sudo .venv/bin/python -m playwright install-deps chromium`.
 
 `setup.sh` creates the link `~/.claude/skills/video-sem-rosto → this repo`. From then on, in Claude Code:
 
@@ -96,7 +96,7 @@ cp templates/exemplo_30s.py $J/job.py
 cp templates/exemplo_30s.txt $J/script.txt
 python3 scripts/tts.py $J                                         # voice + words.json
 python3 scripts/images.py $J/img d_clap="a film clapperboard beside an empty tripod" d_monitor="a widescreen monitor with a play button"
-TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python scripts/capture.py https://github.com/inematds/yt-pubx $J/cap/gh.png
+TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python scripts/capture.py https://github.com/linnoff88-dev/yt-pubx $J/cap/gh.png
 TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $J/job.py stills   # look at out/stills.jpg
 TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $J/job.py          # render
 python3 scripts/qc.py $J/out/video-sem-rosto-teste.mp4
@@ -110,7 +110,7 @@ The example expects `img/d_clap.png`, `img/d_monitor.png` and `cap/gh.png` (the 
 
 ### Voice (`scripts/tts.py` + `scripts/_align.py`)
 1. `script.txt` is split into **beats** (blank line) and **sentences** (up to 160 characters).
-2. The Chatterbox worker (inemavox) generates all the sentences in a single model load, using the voice from `FV_VOICE` (default `nei`, cfg 0.6 / exaggeration 0.6).
+2. The Chatterbox worker (ARCKHÉvox) generates all the sentences in a single model load, using the voice from `FV_VOICE` (default `nei`, cfg 0.6 / exaggeration 0.6).
 3. Local Whisper large-v3 (same lock as explicavideos, one at a time on the GPU) trims the silence at the edges, listens to each sentence and compares it with the text.
 4. A sentence with similarity < `FV_MIN_SIM` (0.80) is **regenerated** (up to 2 times). If it is still bad, the script stops and points to the sentence in `vo_qc.json` — rewrite it (spell the number out, spell the acronym out letter by letter).
 5. It joins everything with pauses (0.28 s between sentences, 0.55 s between beats). `words.json` carries the **script's spelling** with the timing heard by Whisper; a word with no match is interpolated between its neighbours.
@@ -143,19 +143,19 @@ Available pieces:
 | `cursor_click(t0, t1, x0, y0, x1, y1)` | cursor that moves and clicks |
 | `big_card([(text, t), …])` | full-screen yellow card (one strong statement) |
 | `clip(mp4, t, x, y, w, start=, credit=)` | muted excerpt of official video, with a short credit |
-| `offer_page(t)` / `reviews_wall(t, dur)` | screenshot of the inema.club page / testimonials (optional, in `assets/proof/`) |
+| `offer_page(t)` / `reviews_wall(t, dur)` | screenshot of the ARCKHÉ AI page / testimonials (optional, in `assets/proof/`) |
 
 In text: `*word*` = highlight (yellow on dark, marker-pen on light), `_word_` = secondary highlight.
 
 ### Looks
 - **reel** (default): paper ↔ black, chips, 3D render, karaoke caption.
-- **cinema**: `Video(job, look="cinema")` + `templates/pieces_cinema.py` — real image first, slow Ken Burns, letterbox, callouts pointing at the product.
+- **cARCKHÉ**: `Video(job, look="cARCKHÉ")` + `templates/pieces_cARCKHÉ.py` — real image first, slow Ken Burns, letterbox, callouts pointing at the product.
 - **ledger**: `Video(job, look="ledger")` + `templates/pieces_ledger.py` — release notes, counters, changelog lines.
 
-`FV_THEME=inema` (default) applies the INEMA colours and fonts to all three. `FV_THEME=original` goes back to the cream/orange palette of the base kit.
+`FV_THEME=ARCKHÉ` (default) applies the ARCKHÉ colours and fonts to all three. `FV_THEME=original` goes back to the cream/orange palette of the base kit.
 
 ### Sound
-Voice only, at −14 LUFS, plus an optional soundtrack (`<job>/music.mp3`, from inemavox) at −26 dB. **No whoosh** on the cuts (INEMA rule); `FV_WHOOSH=1` turns it on if requested.
+Voice only, at −14 LUFS, plus an optional soundtrack (`<job>/music.mp3`, from ARCKHÉvox) at −26 dB. **No whoosh** on the cuts (ARCKHÉ rule); `FV_WHOOSH=1` turns it on if requested.
 
 ### 3D images (`scripts/images.py`)
 Codex CLI `image_gen` via the ChatGPT subscription (no API), 3 in parallel, ~1–2 min each. House style added automatically: premium matte render, neutral light (no yellowish cast), one object, plain background (`c_` paper / `d_` black), robot only as an industrial humanoid. Fallback: `FV_IMG=flux` uses the local flux2-klein (`localhost:8000`).
@@ -170,7 +170,7 @@ Opens the page at 1600 px (scale 1.5), removes fixed bars and cookie notices, sa
 - One idea per sentence; explain how it works **inside** the tool, with no generic use case.
 - Before × now = against the limitation of the original product.
 - No hype, no invented numbers, no "the README says", no narrating social media.
-- Call to action for **INEMA.CLUB** at ~3:00 and at the end, tied to the video's topic.
+- Call to action for **ARCKHÉ AI** at ~3:00 and at the end, tied to the video's topic.
 - Excerpt of official video: 3–8 s, muted, with a short credit, at most 30 % of the video.
 
 ---
@@ -182,11 +182,11 @@ What the kit brings that is new compared with what we already have: **local voic
 | Project | How the kit helps | Note |
 |---|---|---|
 | **explicavideos** (`sem_avatar` profile, 2.23.11) | A no-avatar version without depending on recording in HeyGen: the voice comes from local Chatterbox in minutes | Today the no-avatar version still uses the recorded avatar's voice; here there is no recording at all |
-| **Project/guide video on the portal** (`inematds/*` repos) | Each new repo gets a 2–5 min video with real screenshots of GitHub and the guide, at no HeyGen cost | Fits at the end of `projetos-landing-guia` / `atualiza-portal` |
-| **refazvideo** | Alternative when there is no OK for an avatar: same script, local `nei` voice, `cinema` look | The base video still carries no written credit |
-| **Tool news (INEMA.VIDEOS, lives4)** | "X is out" becomes a 5–8 min video the same day: research → script → render, with a screenshot of the announcement | Good for daily volume without spending avatar credit |
-| **EN/ES versions** | `inema-traduz` on `script.txt` + `FV_LANG=en|es` — redoes voice and captions without re-recording anything | ES follows the `fila_es.py` queue |
-| **videos-cursos-inema** | Track/module video with a screenshot of the course page and zoom on the step | `ledger`/`reel` looks suit a lesson |
+| **Project/guide video on the portal** (`linnoff88-dev/*` repos) | Each new repo gets a 2–5 min video with real screenshots of GitHub and the guide, at no HeyGen cost | Fits at the end of `projetos-landing-guia` / `atualiza-portal` |
+| **refazvideo** | Alternative when there is no OK for an avatar: same script, local `nei` voice, `cARCKHÉ` look | The base video still carries no written credit |
+| **Tool news (ARCKHÉ.VIDEOS, lives4)** | "X is out" becomes a 5–8 min video the same day: research → script → render, with a screenshot of the announcement | Good for daily volume without spending avatar credit |
+| **EN/ES versions** | `ARCKHÉ-traduz` on `script.txt` + `FV_LANG=en|es` — redoes voice and captions without re-recording anything | ES follows the `fila_es.py` queue |
+| **videos-cursos-ARCKHÉ** | Track/module video with a screenshot of the course page and zoom on the step | `ledger`/`reel` looks suit a lesson |
 | **docflow / finviral (long version)** | `stamp`, counter and `big_card` pieces for numbers | Only where the topic is a tool or data; documentary stays in docflow |
 | **video-explicativo / faceless-explainer** | Same family (HTML → MP4); worth porting `capture.py` + text boxes over there | Not a replacement: those are 1–3 min concept videos with no site to show |
 
@@ -198,16 +198,16 @@ Does not replace: **r7ex / makeshorts / reel-edita** (9:16 with avatar and 7 ste
 
 ```
 SKILL.md                    instructions that Claude Code follows
-PROFILE.md                  INEMA voice, call to action, look and banned words
+PROFILE.md                  ARCKHÉ voice, call to action, look and banned words
 setup.sh / requirements.txt installation + self-test (SELFTEST PASS)
-scripts/fv.py               scene engine, INEMA theme, render and mixing
+scripts/fv.py               scene engine, ARCKHÉ theme, render and mixing
 scripts/tts.py, _align.py   local voice + per-word timing + regeneration of a bad sentence
 scripts/images.py           3D renders (Codex via subscription; local flux as fallback)
 scripts/capture.py          full-page screenshot + text boxes
 scripts/qc.py               technical QC + contact sheet
-templates/                  30 s example, long script template, long job, cinema/ledger look pieces, app screens
+templates/                  30 s example, long script template, long job, cARCKHÉ/ledger look pieces, app screens
 sfx/                        whoosh/pop/tick (off by default)
-assets/proof/               optional screenshots for the call to action (inema.club page, testimonials)
+assets/proof/               optional screenshots for the call to action (ARCKHÉ AI page, testimonials)
 ```
 
 ## Working folders

@@ -8,4 +8,4 @@ Cada frase vira uma cena: título, print real do site, imagem em 3D e legenda pa
 
 No fim sai um vídeo em 1080p, a 60 quadros, pronto para publicar.
 
-O kit está no GitHub, e o passo a passo está no inema.club, de graça.
+O kit está no GitHub, e o passo a passo está no ARCKHÉ AI, de graça.

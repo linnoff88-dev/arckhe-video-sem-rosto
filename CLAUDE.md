@@ -1,11 +1,11 @@
 # CLAUDE.md — video-sem-rosto
 
-Kit de vídeo 16:9 sem rosto (sem câmera, sem avatar). Instruções de uso: `SKILL.md`. Perfil INEMA: `PROFILE.md`. Visêo geral e passos: `README.md`.
+Kit de vídeo 16:9 sem rosto (sem câmera, sem avatar). Instruções de uso: `SKILL.md`. Perfil ARCKHÉ: `PROFILE.md`. Visêo geral e passos: `README.md`.
 
-- Conta/autor dos commits: `inematds <inematds@gmail.com>`. Repo: `inematds/video-sem-rosto`.
-- Nenhuma API paga: voz = Chatterbox local (inemavox), tempo por palavra = Whisper local, imagens = Codex pela assinatura (flux local de reserva). ElevenLabs/OpenRouter nêo entram.
+- Conta/autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Repo: `linnoff88-dev/video-sem-rosto`.
+- Nenhuma API paga: voz = Chatterbox local (ARCKHÉvox), tempo por palavra = Whisper local, imagens = Codex pela assinatura (flux local de reserva). ElevenLabs/OpenRouter nêo entram.
 - Sem fonte: o kit nêo cita material de terceiros que serviu de base (README, SKILL, exemplos, posts).
-- Visual segue `~/projetos/inema-design/DESIGN.md` + `video/style.md` (tema `inema` do `fv.py`). Sem whoosh por padrêo.
+- Visual segue `~/projetos/ARCKHÉ-design/DESIGN.md` + `video/style.md` (tema `ARCKHÉ` do `fv.py`). Sem whoosh por padrêo.
 - Render e captura com `TMPDIR=$(mktemp -d /tmp/fv.XXXX)` (Chromium aborta com caminho de socket longo).
 - Mudou o fluxo? Atualizar a seçêo "O processo, do início ao fim" do README no mesmo commit.
 

@@ -1,7 +1,7 @@
 # <Ferramenta> — roteiro sem rosto (modelo, ≈ 12 min)
 
 **Voz:** `nei` (Chatterbox local) · **Tamanho:** ~1.850 palavras ≈ 12:20 a 150 palavras/min
-**Chamadas:** INEMA.CLUB em ~3:00 e no fim, as duas escritas para ESTE tema. Sem "comenta X".
+**Chamadas:** ARCKHÉ AI em ~3:00 e no fim, as duas escritas para ESTE tema. Sem "comenta X".
 **Fatos conferidos:** lista no fim, cada um com a página onde foi visto.
 
 ---
@@ -24,7 +24,7 @@ Agora: <o que muda com esta ferramenta, em termos do que você consegue fazer>.
 <idem>
 
 ### ~3:00 — Chamada 1
-Se você quer o passo a passo de <tema>, como <o fluxo deste vídeo>, está tudo no INEMA.CLUB, de graça.
+Se você quer o passo a passo de <tema>, como <o fluxo deste vídeo>, está tudo no ARCKHÉ AI, de graça.
 <Uma frase do que tem lá ligado a este tema: curso X, guia Y, projeto Z.>
 
 ### 3:30 — Recurso 3 … 6
@@ -37,7 +37,7 @@ Se você quer o passo a passo de <tema>, como <o fluxo deste vídeo>, está tudo
 <Do zero ao primeiro resultado, como se a pessoa estivesse acompanhando na tela.>
 
 ### 11:30 — Chamada 2 e fecho
-<Resumo de 2 frases do que a ferramenta faz.> Tá tudo no inema.club. <Despedida curta.>
+<Resumo de 2 frases do que a ferramenta faz.> Tá tudo no ARCKHÉ AI. <Despedida curta.>
 
 ---
 

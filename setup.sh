@@ -13,15 +13,15 @@ command -v codex   >/dev/null || echo "aviso: Codex CLI ausente — sem renders 
 "$DIR/.venv/bin/python" -m pip install --quiet -r "$DIR/requirements.txt"
 "$DIR/.venv/bin/python" -m playwright install chromium
 
-# 2. voz e Whisper locais (inemavox)
-VOX="${INEMAVOX_DIR:-$HOME/projetos/inemavox}"
+# 2. voz e Whisper locais (ARCKHÉvox)
+VOX="${ARCKHÉVOX_DIR:-$HOME/projetos/ARCKHÉvox}"
 CB="${CHATTERBOX_PYTHON:-$HOME/miniconda3/envs/chatterbox/bin/python3}"
 VOICE="${FV_VOICE:-nei}"
 case "$VOICE" in *.wav) REF="$VOICE" ;; *) REF="${FV_VOICE_DIR:-$HOME/projetos/timesmkt3/media/voice-refs}/$VOICE.wav" ;; esac
 for f in "$VOX/chatterbox_tts_worker.py" "$VOX/venv/bin/python" "$CB" "$REF"; do
   [ -e "$f" ] || { echo "Falta: $f (ver README › Instalaçêo; voz própria: export FV_VOICE=/caminho/voz.wav)"; exit 1; }
 done
-"$VOX/venv/bin/python" -c "import faster_whisper, soundfile" || { echo "faster-whisper ausente no venv do inemavox"; exit 1; }
+"$VOX/venv/bin/python" -c "import faster_whisper, soundfile" || { echo "faster-whisper ausente no venv do ARCKHÉvox"; exit 1; }
 
 # 3. skill visível para o Claude Code
 mkdir -p "$HOME/.claude/skills"
