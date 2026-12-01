@@ -5,10 +5,10 @@ description: Vídeo explicativo 16:9 SEM ROSTO (sem câmera, sem avatar) a parti
 
 # Vídeo sem rosto (16:9, voz + motion design)
 
-**Leia `PROFILE.md` primeiro** (voz, chamada, visual, palavras proibidas). Python do motor: `FVPY=~/projetos/video-sem-rosto/.venv/bin/python`.
+**Leia `PROFILE.md` primeiro** (voz, chamada, visual, palavras proibidas). Python do motor: `FVPY=~/projetos/arckhe-video-sem-rosto/.venv/bin/python`.
 Ponto de partida: `templates/exemplo_30s.py` (30 s). Roteiro longo: `templates/roteiro_longo_modelo.md`.
 
-## Pipeline (pasta: `~/projetos/output/video-sem-rosto/<data>-<slug>/`)
+## Pipeline (pasta: `~/projetos/output/arckhe-video-sem-rosto/<data>-<slug>/`)
 Forma do vídeo longo: gancho (ferramenta nomeada na 1ª frase) → o que aconteceu → por que importa (antes × agora) →
 recursos, um bloco cada, descritos como aparecem na ferramenta (onde clica, o que aparece) → chamada 1 (~3:00) → mais
 recursos → como instalar/rodar → o primeiro uso, passo a passo → chamada 2. ~1.850 palavras ≈ 12 min.

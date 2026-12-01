@@ -8,7 +8,7 @@ video-sem-rosto es un kit (una "skill") que enseña a Claude Code a hacer videos
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/** · Video de prueba: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1)
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/** · Video de prueba: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1)
 
 
 ## 🎬 Ejemplos
@@ -17,7 +17,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 |---|---|
 | [![Ejemplo 1 — look reel: el propio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-reel.mp4) | [![Ejemplo 2 — look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-ledger.mp4) |
 
-Haz clic en la imagen para abrir el video (narración en portugués). En 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1). Los dos salen de `templates/exemplo_30s.py` y `templates/exemplo_ledger.py`.
+Haz clic en la imagen para abrir el video (narración en portugués). En 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Los dos salen de `templates/exemplo_30s.py` y `templates/exemplo_ledger.py`.
 
 ---
 
@@ -54,7 +54,7 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script · 🤖 agente (Claude Cod
 | 12 | Miniaturas + descripción con capítulos | Codex image_gen con el gancho dibujado; capítulos sacados del guion | 🤖 |
 | 13 | Publicar | `yt-pubx publicar … --dry-run` → revisar → publicar; ES va a `fila_es.py` | 🧠 aprueba · ⚙️ publica |
 
-`$FVPY` = `~/projetos/video-sem-rosto/.venv/bin/python` (creado por `setup.sh`). Ejecuta render y captura con
+`$FVPY` = `~/projetos/arckhe-video-sem-rosto/.venv/bin/python` (creado por `setup.sh`). Ejecuta render y captura con
 `TMPDIR=$(mktemp -d /tmp/fv.XXXX)` por delante: Chromium aborta con una ruta de socket demasiado larga.
 
 ---
@@ -91,7 +91,7 @@ haz un video sin rostro sobre https://github.com/dono/projeto — unos 8 minutos
 ### Prueba de 30–40 s
 
 ```bash
-J=~/projetos/output/video-sem-rosto/teste; mkdir -p $J/img $J/cap
+J=~/projetos/output/arckhe-video-sem-rosto/teste; mkdir -p $J/img $J/cap
 cp templates/exemplo_30s.py $J/job.py
 cp templates/exemplo_30s.txt $J/script.txt
 python3 scripts/tts.py $J                                         # voz + words.json
@@ -211,7 +211,7 @@ assets/proof/               capturas opcionales para la llamada (página de ARCK
 ```
 
 ## Carpetas de trabajo
-Cada video queda en `~/projetos/output/video-sem-rosto/<fecha>-<slug>/` con `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` y `out/`.
+Cada video queda en `~/projetos/output/arckhe-video-sem-rosto/<fecha>-<slug>/` con `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` y `out/`.
 
 ## Versión
 `1.0.1` — 26/10/2026. Historial en `CHANGELOG.md`.

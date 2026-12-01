@@ -1,5 +1,5 @@
 """Vídeo sem rosto — teste de ~40 s (o próprio kit). Tempos = segundos da narraçêo (words.json)."""
-import sys, os; sys.path.insert(0, os.path.expanduser("~/.claude/skills/video-sem-rosto/scripts"))
+import sys, os; sys.path.insert(0, os.path.expanduser("~/.claude/skills/arckhe-video-sem-rosto/scripts"))
 from fv import *
 J = os.path.dirname(os.path.abspath(__file__)); I = lambda n: os.path.join(J, "img", n + ".png"); C = lambda n: os.path.join(J, "cap", n)
 v = Video(J, "video-sem-rosto-teste")

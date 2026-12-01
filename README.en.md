@@ -8,7 +8,7 @@ video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · Test video: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1)
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · Test video: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1)
 
 
 ## 🎬 Examples
@@ -17,7 +17,7 @@ Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arck
 |---|---|
 | [![Example 1 — reel look: the kit itself (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-reel.mp4) | [![Example 2 — ledger look: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-ledger.mp4) |
 
-Click the image to open the video (narration in Portuguese). In 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1). Both come from `templates/exemplo_30s.py` and `templates/exemplo_ledger.py`.
+Click the image to open the video (narration in Portuguese). In 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Both come from `templates/exemplo_30s.py` and `templates/exemplo_ledger.py`.
 
 ---
 
@@ -54,7 +54,7 @@ Who does it: 🧠 session with Nei · ⚙️ script · 🤖 agent (Claude Code f
 | 12 | Thumbs + description with chapters | Codex image_gen with the hook drawn in; chapters taken from the script | 🤖 |
 | 13 | Publish | `yt-pubx publicar … --dry-run` → review → publish; ES goes to `fila_es.py` | 🧠 approves · ⚙️ publishes |
 
-`$FVPY` = `~/projetos/video-sem-rosto/.venv/bin/python` (created by `setup.sh`). Run render and capture with
+`$FVPY` = `~/projetos/arckhe-video-sem-rosto/.venv/bin/python` (created by `setup.sh`). Run render and capture with
 `TMPDIR=$(mktemp -d /tmp/fv.XXXX)` in front: Chromium aborts when the socket path is too long.
 
 ---
@@ -91,7 +91,7 @@ faz um vídeo sem rosto sobre https://github.com/dono/projeto — uns 8 minutos,
 ### 30–40 s test
 
 ```bash
-J=~/projetos/output/video-sem-rosto/teste; mkdir -p $J/img $J/cap
+J=~/projetos/output/arckhe-video-sem-rosto/teste; mkdir -p $J/img $J/cap
 cp templates/exemplo_30s.py $J/job.py
 cp templates/exemplo_30s.txt $J/script.txt
 python3 scripts/tts.py $J                                         # voice + words.json
@@ -211,7 +211,7 @@ assets/proof/               optional screenshots for the call to action (ARCKHÉ
 ```
 
 ## Working folders
-Each video lives in `~/projetos/output/video-sem-rosto/<date>-<slug>/` with `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` and `out/`.
+Each video lives in `~/projetos/output/arckhe-video-sem-rosto/<date>-<slug>/` with `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` and `out/`.
 
 ## Version
 `1.0.1` — 10/26/2026. History in `CHANGELOG.md`.

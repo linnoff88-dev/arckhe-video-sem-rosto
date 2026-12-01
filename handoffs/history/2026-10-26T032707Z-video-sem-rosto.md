@@ -30,7 +30,7 @@ Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — pr
 
 ## Arquivos alterados
 - `SKILL.md`, `PROFILE.md`, `README.md`, `README.en.md`, `README.es.md`, `setup.sh`, `scripts/*`, `templates/*`, `guia/**`, `capa/capa.png`, `.github/workflows/pages.yml`, `CLAUDE.md`, `CHANGELOG.md`, `FALHAS.md`
-- Fora do projeto: `~/projetos/output/video-sem-rosto/2026-10-25-teste-30s/` (job de teste), `~/projetos/output/posts-telegram/2026-10-26-video-sem-rosto.md`, `~/projetos/wifi/pendencias.md` (linha do PRO), `~/.claude/skills/video-sem-rosto` (symlink)
+- Fora do projeto: `~/projetos/output/arckhe-video-sem-rosto/2026-10-25-teste-30s/` (job de teste), `~/projetos/output/posts-telegram/2026-10-26-video-sem-rosto.md`, `~/projetos/wifi/pendencias.md` (linha do PRO), `~/.claude/skills/video-sem-rosto` (symlink)
 
 ## Memória e regras duráveis tocadas
 - `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/project_video_sem_rosto.md` — estado do projeto

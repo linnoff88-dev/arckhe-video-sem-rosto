@@ -10,7 +10,7 @@ O video-sem-rosto êÂ© um kit (uma "skill") que ensina o Claude Code a fazer
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/** êÂ· VêÂ­deo de teste: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/** êÂ· VêÂ­deo de teste: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1)
 
 
 ## ê°Å¸Å½Â¬ Exemplos
@@ -19,7 +19,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 |---|---|
 | [![Exemplo 1 ê¢â¬â look reel: o prêÂ³prio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-reel.mp4) | [![Exemplo 2 ê¢â¬â look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-ledger.mp4) |
 
-Clique na imagem para abrir o vêÂ­deo. Em 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/video-sem-rosto/releases/tag/v1.0.1). Os dois saem de `templates/exemplo_30s.py` e `templates/exemplo_ledger.py`.
+Clique na imagem para abrir o vêÂ­deo. Em 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Os dois saem de `templates/exemplo_30s.py` e `templates/exemplo_ledger.py`.
 
 ---
 
@@ -56,7 +56,7 @@ Quem faz: ê°Å¸Â§Â  sessêÂ£o com o Nei êÂ· ê¢Å¡â¢ê¯Â
 | 12 | Thumbs + descriêÂ§êÂ£o com capêÂ­tulos | Codex image_gen com o gancho desenhado; capêÂ­tulos tirados do roteiro | ê°Å¸Â¤â |
 | 13 | Publicar | `yt-pubx publicar ê¢â¬Â¦ --dry-run` ê¢â â olhar ê¢â â publicar; ES vai para `fila_es.py` | ê°Å¸Â§Â  aprova êÂ· ê¢Å¡â¢ê¯Â¸Â publica |
 
-`$FVPY` = `~/projetos/video-sem-rosto/.venv/bin/python` (criado pelo `setup.sh`). Rode render e captura com
+`$FVPY` = `~/projetos/arckhe-video-sem-rosto/.venv/bin/python` (criado pelo `setup.sh`). Rode render e captura com
 `TMPDIR=$(mktemp -d /tmp/fv.XXXX)` na frente: o Chromium aborta com caminho de socket longo demais.
 
 ---
@@ -93,7 +93,7 @@ faz um vêÂ­deo sem rosto sobre https://github.com/dono/projeto ê¢â¬â
 ### Teste de 30ê¢â¬â40 s
 
 ```bash
-J=~/projetos/output/video-sem-rosto/teste; mkdir -p $J/img $J/cap
+J=~/projetos/output/arckhe-video-sem-rosto/teste; mkdir -p $J/img $J/cap
 cp templates/exemplo_30s.py $J/job.py
 cp templates/exemplo_30s.txt $J/script.txt
 python3 scripts/tts.py $J                                         # voz + words.json
@@ -213,7 +213,7 @@ assets/proof/               prints opcionais para a chamada (pêÂ¡gina do AR
 ```
 
 ## Pastas de trabalho
-Cada vêÂ­deo fica em `~/projetos/output/video-sem-rosto/<data>-<slug>/` com `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` e `out/`.
+Cada vêÂ­deo fica em `~/projetos/output/arckhe-video-sem-rosto/<data>-<slug>/` com `script.txt`, `vo.mp3`, `words.json`, `img/`, `cap/`, `clips/`, `job.py` e `out/`.
 
 ## VersêÂ£o
 `1.0.1` ê¢â¬â 26/10/2026. HistêÂ³rico em `CHANGELOG.md`.
