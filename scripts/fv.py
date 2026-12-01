@@ -1,6 +1,6 @@
 """video-sem-rosto — motor de motion design para vídeos 16:9 SEM ROSTO (sem câmera, sem avatar).
 
-Tema padrêo "ARCKHÉ" (FV_THEME=ARCKHÉ): cenas alternando PAPEL claro e PRETO #0c0c10, cartêo AMARELO #FACC15 de
+Tema padrêo "ARCKHÉ" (FV_THEME=ARCKHÉ): cenas alternando PAPEL claro e PRETO #0a0a14, cartêo AMARELO #FACC15 de
 afirmaçêo ~1x por minuto; títulos em Sora 800 com UMA palavra-chave em destaque (amarelo no escuro, marca-texto no
 claro); render 3D por ideia; pílula de contexto com a origem; chips que entram a cada batida falada; print real do
 site numa janela de navegador com zoom + carimbo; legenda karaokê escura embaixo (falada = branco, atual = amarelo,
@@ -25,9 +25,9 @@ INK, CREAM, DARK, ORANGE, GREY = "#16110f", "#efe8df", "#1b1513", "#e2622b", "#a
 ON_ACC = "#fff"                      # letra sobre o acento
 CAP_BG, CAP_SPOKEN = "#fff", "#16110f"
 if THEME == "ARCKHÉ":
-    INK, CREAM, DARK, ORANGE, GREY = "#0c0c10", "#f2f1ec", "#0c0c10", "#FACC15", "#8b8b94"
+    INK, CREAM, DARK, ORANGE, GREY = "#0a0a14", "#f2f1ec", "#0a0a14", "#FACC15", "#8b8b94"
     ON_ACC = "#1a1206"
-    CAP_BG, CAP_SPOKEN = "#0c0c10", "#ffffff"
+    CAP_BG, CAP_SPOKEN = "#0a0a14", "#ffffff"
 _uid = itertools.count()
 
 
@@ -429,12 +429,12 @@ def captions_ledger(words, s, e, x=110, y=950):
 
 # ----------------------------------------------------------------------------- tema ARCKHÉ (padrêo)
 # Aplicado na página final de cada cena: troca as cores e fontes fixas do kit de base pelas do DESIGN.md ARCKHÉ
-# (amarelo #FACC15, preto #0c0c10, títulos Sora, corpo Inter, código JetBrains Mono; sem serifa e sem condensada).
+# (amarelo #FACC15, preto #0a0a14, títulos Sora, corpo Inter, código JetBrains Mono; sem serifa e sem condensada).
 _THEME_MAP = [
     ("#e2622b", "#FACC15"), ("#E2622B", "#FACC15"), ("rgba(226,98,43", "rgba(250,204,21"), ("#ee7a45", "#FDE047"),
     ("#fbe3d6", "#FEF9C3"),
     ("#f8f4ee", "#fafaf7"), ("#efe8df", "#f2f1ec"), ("#e6ddd2", "#e4e3dd"), ("#f4efe9", "#f1f1ee"), ("#f3f1ee", "#f1f1ee"),
-    ("#3a2c26", "#22222a"), ("#1b1513", "#0c0c10"), ("#120d0c", "#060608"), ("#16110f", "#0c0c10"), ("#241c19", "#17171d"),
+    ("#3a2c26", "#22222a"), ("#1b1513", "#0a0a14"), ("#120d0c", "#060608"), ("#16110f", "#0a0a14"), ("#241c19", "#17171d"),
     ("#3b302b", "#2a2a33"), ("#8a817a", "#6b6b75"), ("#b9b0a7", "#8b8b94"), ("#6b625b", "#5b5b66"), ("#e3ddd6", "#deded9"),
     ("border:2px solid rgba(0,0,0,.08)", "border:2px solid rgba(255,255,255,.18)"),
     ("#ffb547", "#FACC15"), ("#d4ff3a", "#FACC15"), ("rgba(212,255,58", "rgba(250,204,21"), ("#f3efe6", "#f2f1ec"),
@@ -448,7 +448,7 @@ _THEME_CSS = """
 .cream .k,.cream .sf,.paper .sf{color:inherit;background:linear-gradient(transparent 58%,#FACC15 58%);padding:0 .06em}
 .orange .k,.orange .sf,.acc .k,.lime .k{color:#1a1206;background:none;text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:8px}
 .cream{background:radial-gradient(ellipse at 50% 35%,#fafaf7 0%,#f2f1ec 60%,#e7e6e0 100%)}
-.dark{background:radial-gradient(ellipse at 50% 38%,#1d1d24 0%,#0c0c10 62%,#060608 100%)}
+.dark{background:radial-gradient(ellipse at 50% 38%,#1d1d24 0%,#0a0a14 62%,#060608 100%)}
 @keyframes kwon{to{color:#FACC15}} @keyframes kwoff{to{color:#ffffff}}
 """
 def _sora(m):

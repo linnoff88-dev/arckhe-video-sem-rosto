@@ -1,4 +1,4 @@
-[![video-sem-rosto](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![video-sem-rosto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,14 +8,14 @@ video-sem-rosto is a kit (a "skill") that teaches Claude Code to make horizontal
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · Test video: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1)
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/en/** · Test video: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1)
 
 
 ## 🎬 Examples
 
 | Example 1 — reel look: the kit itself (~40 s) | Example 2 — ledger look: yt-pubx (~35 s) |
 |---|---|
-| [![Example 1 — reel look: the kit itself (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-reel.mp4) | [![Example 2 — ledger look: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/assets/exemplo-ledger.mp4) |
+| [![Example 1 — reel look: the kit itself (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-reel.mp4) | [![Example 2 — ledger look: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-ledger.mp4) |
 
 Click the image to open the video (narration in Portuguese). In 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Both come from `templates/exemplo_30s.py` and `templates/exemplo_ledger.py`.
 
@@ -25,7 +25,7 @@ Click the image to open the video (narration in Portuguese). In 1080p60: [releas
 The agent researches the official source, writes the script, you approve it, the voice is generated **on your machine** and each sentence becomes a motion-design scene: title, real screenshot of the site, 3D image and word-by-word caption, in 1080p at 60 frames per second.
 
 - 🎙️ **Local voice** (Chatterbox, cloned voice) with the timing of each word measured by local Whisper, **no paid API**.
-- 🎨 **ARCKHÉ theme**: black `#0c0c10`, light paper, yellow `#FACC15`, Sora headings, Inter body.
+- 🎨 **ARCKHÉ theme**: black `#0a0a14`, light paper, yellow `#FACC15`, Sora headings, Inter body.
 - 🖼️ **Real screenshots**: opens the page, finds the text the voice quotes and zooms in on it.
 - 🎬 **3 looks** (reel, cARCKHÉ, ledger) so the videos don't all look the same.
 - ✅ **Gates**: script approved before the voice; a badly spoken sentence is regenerated; technical QC at the end.
@@ -74,7 +74,7 @@ Prerequisites (`setup.sh` checks them and tells you what's missing):
 Different paths? `ARCKHÉVOX_DIR`, `CHATTERBOX_PYTHON`, `FV_VOICE` (name in `FV_VOICE_DIR` or a `.wav` path). At ARCKHÉ, `FV_VOICE=nei` uses the voice already recorded in `~/projetos/timesmkt3/media/voice-refs/`.
 
 ```bash
-git clone https://github.com/linnoff88-dev/video-sem-rosto ~/projetos/video-sem-rosto
+git clone https://github.com/linnoff88-dev/arckhe-video-sem-rosto ~/projetos/video-sem-rosto
 cd ~/projetos/video-sem-rosto
 bash setup.sh          # creates .venv, installs Playwright+Chromium, checks voice/Whisper, links the skill
                        # must end with: SELFTEST PASS

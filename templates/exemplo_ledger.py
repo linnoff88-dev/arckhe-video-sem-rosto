@@ -38,7 +38,7 @@ v.scene(23.6, 29.7, "paper",
 v.scene(29.7, 35.4, "navy",
     lhead("Passo a passo no *ARCKHÉ AI*", 29.8, y=110, size=92, dark=True)
     + mono("Projeto aberto · GitHub", 30.8, 110, 260, dark=True)
-    + browser(C("guia.png"), 30.2, 700, 330, 1100, 560, url="https://linnoff88-dev.github.io/arckhe-/guia/", scroll=[(31.5, 0), (34.5, 700)]))
+    + browser(C("guia.png"), 30.2, 700, 330, 1100, 560, url="https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/", scroll=[(31.5, 0), (34.5, 700)]))
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["stills"]: print(v.stills())

@@ -46,7 +46,7 @@ if __name__ == "__main__":
     jobs = []
     for a in sys.argv[2:]:
         n, pr = a.split("=", 1)
-        bg = "#0c0c10 near-black" if n.startswith("d_") else "#f2f1ec light warm-grey paper"
+        bg = "#0a0a14 near-black" if n.startswith("d_") else "#f2f1ec light warm-grey paper"
         jobs.append((n, pr, bg))
     with cf.ThreadPoolExecutor(3) as ex:
         for f in cf.as_completed([ex.submit(gen, out, n, p, b) for n, p, b in jobs]):

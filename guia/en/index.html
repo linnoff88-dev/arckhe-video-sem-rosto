@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>video-sem-rosto — explainer video with no camera and no avatar</title>
 <meta name="description" content="A kit for Claude Code to make 16:9 explainer videos with no camera and no avatar: research, approved script, local voice, real screenshots and motion design in 1080p60.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -120,7 +121,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/video-sem-rosto" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-video-sem-rosto" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,10 +134,10 @@
       <p class="lead">You hand over the link to a tool. The agent researches it and writes the script, you approve it, and every sentence becomes a scene with a real screenshot, a 3D image and word-by-word captions.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/video-sem-rosto" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-video-sem-rosto" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="video-sem-rosto banner: explainer video with no camera and no avatar"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="video-sem-rosto banner: explainer video with no camera and no avatar"></figure>
   </div>
 </header>
 
@@ -149,7 +150,7 @@
   <span class="chip">What it is</span>
   <h2>A motion design studio operated by the agent</h2>
   <p class="sub">Each scene is an HTML page animated to the exact timing of the speech. Chromium advances frame by frame and ffmpeg assembles the video.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="The kit's stages: research, approved script, local voice, real screenshots, 1080p60 render and QC" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The kit's stages: research, approved script, local voice, real screenshots, 1080p60 render and QC" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎙️ Local, verified voice</h3><p>Chatterbox generates each sentence with the cloned voice; the local Whisper listens, compares it with the script and regenerates any sentence that came out wrong. No paid API.</p></div>
     <div class="card"><h3>🖼️ Real screenshot with zoom</h3><p><code>capture.py</code> opens the page, finds the text the voice mentions and returns its position, so the zoom and the ring land exactly there.</p></div>
@@ -173,7 +174,7 @@
   </div>
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><h3>3 looks</h3><p><strong>reel</strong> (paper ↔ black, chips, 3D), <strong>cARCKHÉ</strong> (real image first, letterbox) and <strong>ledger</strong> (release notes, counters). Alternate between videos.</p></div>
-    <div class="card"><h3>ARCKHÉ theme</h3><p>Black <code>#0c0c10</code>, light paper, yellow <code>#FACC15</code>, Sora headings and Inter body text, applied across all three looks. <code>FV_THEME=original</code> returns to the cream/orange palette.</p></div>
+    <div class="card"><h3>ARCKHÉ theme</h3><p>Black <code>#0a0a14</code>, light paper, yellow <code>#6C67BD</code>, Sora headings and Inter body text, applied across all three looks. <code>FV_THEME=original</code> returns to the cream/orange palette.</p></div>
     <div class="card"><h3>Clean sound</h3><p>Just the voice, at −14 LUFS, plus an optional quiet music bed. No whoosh on the cuts (<code>FV_WHOOSH=1</code> turns it on, if you want it).</p></div>
   </div>
 </div></section>
@@ -209,7 +210,7 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Clone and install</h3>
     <p>Creates the project's <code>.venv</code> (Playwright + Pillow), checks voice and Whisper, and links the skill at <code>~/.claude/skills/video-sem-rosto</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/video-sem-rosto</span> ~/projetos/video-sem-rosto
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-video-sem-rosto</span> ~/projetos/video-sem-rosto
 <span class="k">cd</span> ~/projetos/video-sem-rosto && <span class="k">bash setup.sh</span>   <span class="c"># must end with SELFTEST PASS</span></pre>
   </div></div>
 
@@ -282,7 +283,7 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Chatterbox + local Whisper</div><div class="pill">Playwright + ffmpeg</div>
     <p style="margin-top:18px">video-sem-rosto · video with no camera and no avatar ·
-      <a href="https://github.com/linnoff88-dev/video-sem-rosto">linnoff88-dev/video-sem-rosto</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-video-sem-rosto">linnoff88-dev/video-sem-rosto</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
