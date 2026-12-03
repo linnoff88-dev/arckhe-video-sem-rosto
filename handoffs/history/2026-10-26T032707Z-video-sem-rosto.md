@@ -4,7 +4,7 @@
 Raiz `~/projetos/video-sem-rosto` (linnoff88-dev/video-sem-rosto, público). Pedido do Nei (25/10): a partir de um kit de terceiro de "faceless video", criar repo, configurar tudo, README completo, publicar no ARCKHÉ.VIDEOS e no portal, e dizer onde é útil nos nossos projetos. Sessêo aberta no `~/projetos/wifi`.
 
 ## Objetivo atual
-Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — pronto = `publica.sh "video-sem-rosto"` rodado com o item em `projetos.json`/`base.json`.
+Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉ AI-mono) — pronto = `publica.sh "video-sem-rosto"` rodado com o item em `projetos.json`/`base.json`.
 
 ## Estado aceito
 - [confirmed] Kit adaptado: voz local Chatterbox `nei` + Whisper local (`scripts/tts.py`, `scripts/_align.py`), tema ARCKHÉ e loudnorm 2 passadas (`scripts/fv.py`), imagens Codex/flux (`scripts/images.py`), `scripts/qc.py`, `setup.sh` com .venv — evidência: commit 535645b
@@ -56,7 +56,7 @@ Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — pr
 - PRO — parou em: portal publicado, publica.sh nêo rodado — falta: enrichment `projeto:video-sem-rosto-guia` + `publica.sh`
 
 ## Próxima açêo exata
-Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado: classificar `projeto:video-sem-rosto-guia` no `~/projetos/ARCKHÉpro-mono/packages/content-base/enrichment.json` e rodar `bash ~/.claude/skills/atualiza-portal/scripts/publica.sh "video-sem-rosto"`.
+Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado: classificar `projeto:video-sem-rosto-guia` no `~/projetos/ARCKHÉ AI-mono/packages/content-base/enrichment.json` e rodar `bash ~/.claude/skills/atualiza-portal/scripts/publica.sh "video-sem-rosto"`.
 
 ## Mapa de retomada
 - `README.md` — o que o kit faz e onde usar
@@ -68,7 +68,7 @@ Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado
 1. Qual é a tarefa atual e o critério de pronto? → publicar no PRO via publica.sh — fonte: `~/projetos/wifi/pendencias.md` — chave: `publica.sh`
 2. Qual foi a última decisêo e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `CARCKHÉ com IA`
 3. O que nêo pode mudar? → nêo citar fonte do kit; sem API — fonte: `CLAUDE.md` — chave: `fonte`
-4. O que está pela metade? → PRO (ARCKHÉbuscas + ARCKHÉpro-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
+4. O que está pela metade? → PRO (ARCKHÉbuscas + ARCKHÉ AI-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
 5. Qual é a próxima açêo, por quê, e precisa de aprovaçêo? → enrichment + publica.sh depois da resposta do Nei sobre o lote — fonte: `~/projetos/wifi/pendencias.md` — chave: `enrichment`
 
 ## Checagem de compartilhamento
