@@ -68,7 +68,7 @@ Pré-requisitos (o `setup.sh` confere e diz o que falta):
 | O quê | Para quê | Como instalar |
 |---|---|---|
 | Python 3 + ffmpeg | motor e encode | `sudo apt install python3-venv ffmpeg` |
-| [arckhevox](https://github.com/linnoff88-dev/arckhevox) | worker do Chatterbox + `venv` com faster-whisper (tempo por palavra) | `git clone https://github.com/linnoff88-dev/arckhevox ~/projetos/arckhevox && cd ~/projetos/arckhevox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
+| [arckhevox](https://github.com/linnoff88-dev/arckhe-video-sem-rosto) | worker do Chatterbox + `venv` com faster-whisper (tempo por palavra) | `git clone https://github.com/linnoff88-dev/arckhe-video-sem-rosto ~/projetos/arckhevox && cd ~/projetos/arckhevox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
 | Chatterbox (conda `chatterbox`) | modelo aberto que clona a voz de um áudio curto (GPU recomendada) | `conda create -n chatterbox python=3.11 -y && ~/miniconda3/envs/chatterbox/bin/pip install chatterbox-tts soundfile` |
 | Voz de referência | a voz que narra: 10 s de fala limpa, `.wav` 24 kHz mono | `ffmpeg -i gravacao.m4a -ss 2 -t 10 -ac 1 -ar 24000 ~/minha-voz.wav && export FV_VOICE=~/minha-voz.wav` |
 | Codex CLI logado (opcional) | imagens 3D pela assinatura do ChatGPT | `codex login` — sem ele, use só prints/logos ou `FV_IMG=flux` se tiver um servidor flux2-klein local |

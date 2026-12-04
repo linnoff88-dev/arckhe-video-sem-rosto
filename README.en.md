@@ -1,4 +1,4 @@
-[![video-sem-rosto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/en/)
+[![video-sem-rosto](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -66,7 +66,7 @@ Prerequisites (`setup.sh` checks them and tells you what's missing):
 | What | What for | How to install |
 |---|---|---|
 | Python 3 + ffmpeg | engine and encoding | `sudo apt install python3-venv ffmpeg` |
-| [ARCKHÉvox](https://github.com/linnoff88-dev/ARCKHÉvox) | Chatterbox worker + `venv` with faster-whisper (per-word timing) | `git clone https://github.com/linnoff88-dev/ARCKHÉvox ~/projetos/ARCKHÉvox && cd ~/projetos/ARCKHÉvox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
+| [ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-vox) | Chatterbox worker + `venv` with faster-whisper (per-word timing) | `git clone https://github.com/linnoff88-dev/arckhe-vox ~/projetos/ARCKHÉvox && cd ~/projetos/ARCKHÉvox && python3 -m venv venv && venv/bin/pip install faster-whisper soundfile numpy` |
 | Chatterbox (conda `chatterbox`) | open model that clones a voice from a short audio clip (GPU recommended) | `conda create -n chatterbox python=3.11 -y && ~/miniconda3/envs/chatterbox/bin/pip install chatterbox-tts soundfile` |
 | Reference voice | the narrating voice: 10 s of clean speech, `.wav` 24 kHz mono | `ffmpeg -i gravacao.m4a -ss 2 -t 10 -ac 1 -ar 24000 ~/minha-voz.wav && export FV_VOICE=~/minha-voz.wav` |
 | Codex CLI logged in (optional) | 3D images via the ChatGPT subscription | `codex login` — without it, use only screenshots/logos or `FV_IMG=flux` if you have a local flux2-klein server |
