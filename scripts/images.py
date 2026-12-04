@@ -19,14 +19,14 @@ def gen(out, name, prompt, bg):
 
 
 def gen_codex(p, text):
-    """Geraçêo de imagem do ChatGPT pelo Codex CLI (login da assinatura). ~1–2 min por imagem, no máximo 3 em paralelo."""
+    """Geração de imagem do ChatGPT pelo Codex CLI (login da assinatura). ~1–2 min por imagem, no máximo 3 em paralelo."""
     wd = tempfile.mkdtemp(prefix="fvimg_")
     msg = ("Use your built-in image generation tool (NOT code, NOT PIL) to create ONE image, 16:9 landscape, and save it in the "
            "current folder as out.png. " + text + "\nReply only with the saved path.")
     pr = subprocess.run(["codex", "exec", "--skip-git-repo-check", "-s", "workspace-write", "-"], input=msg, cwd=wd,
                         capture_output=True, text=True, timeout=900)
     c = glob.glob(os.path.join(wd, "*.png")) + glob.glob(os.path.join(wd, "*.jpg"))
-    if not c: raise RuntimeError("codex nêo gerou imagem: " + (pr.stdout + pr.stderr)[-300:])
+    if not c: raise RuntimeError("codex não gerou imagem: " + (pr.stdout + pr.stderr)[-300:])
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", c[0], p], check=True)
     return p, "ok"
 

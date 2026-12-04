@@ -1,7 +1,7 @@
 """video-sem-rosto — motor de motion design para vídeos 16:9 SEM ROSTO (sem câmera, sem avatar).
 
-Tema padrêo "ARCKHÉ" (FV_THEME=ARCKHÉ): cenas alternando PAPEL claro e PRETO #0a0a14, cartêo AMARELO #FACC15 de
-afirmaçêo ~1x por minuto; títulos em Sora 800 com UMA palavra-chave em destaque (amarelo no escuro, marca-texto no
+Tema padrão "ARCKHÉ" (FV_THEME=ARCKHÉ): cenas alternando PAPEL claro e PRETO #0a0a14, cartão AMARELO #FACC15 de
+afirmação ~1x por minuto; títulos em Sora 800 com UMA palavra-chave em destaque (amarelo no escuro, marca-texto no
 claro); render 3D por ideia; pílula de contexto com a origem; chips que entram a cada batida falada; print real do
 site numa janela de navegador com zoom + carimbo; legenda karaokê escura embaixo (falada = branco, atual = amarelo,
 por vir = cinza). FV_THEME=original devolve a paleta creme/laranja do kit de base.
@@ -270,7 +270,7 @@ def reviews_wall(at, dur, x=110, y=170, w=1700, h=690, cols=2, start_idx=0, spee
 
 def offer_page(at, x=260, y=120, w=1400, h=760, scroll=None, img=None):
     """Print real da página da sua oferta (assets/proof/offer_page.png, ou img=) rolando numa janela de navegador.
-    URL na barra = FV_OFFER_URL (padrêo ARCKHÉ AI)."""
+    URL na barra = FV_OFFER_URL (padrão ARCKHÉ AI)."""
     return browser(img or os.path.join(PROOF, "offer_page.png"), at, x, y, w, h, scroll=scroll or [(at + .6, 0), (at + 4, 1500)],
                    url=os.environ.get("FV_OFFER_URL", "ARCKHÉ AI"), page_w=2800)
 
@@ -346,7 +346,7 @@ window.__ready = async () => { await document.fonts.ready; const vs = [...docume
   await Promise.all(vs.map(v => v.readyState >= 2 ? null : new Promise(r => { v.addEventListener('loadeddata', r, {once: true}); setTimeout(r, 8000); }))); };"""
 
 
-# ----------------------------------------------------------------------------- LOOK 2: "cARCKHÉ" — para o vídeo nêo parecer
+# ----------------------------------------------------------------------------- LOOK 2: "cARCKHÉ" — para o vídeo não parecer
 # sempre o mesmo modelo. Footage-first, dark warm palette, serif display +
 # mono labels, subtitle captions (no pill), light-leak cuts, letterbox. Use Video(..., look="cARCKHÉ") with bg "film" | "warm" | "ink".
 CARCKHÉ_CSS = """
@@ -381,7 +381,7 @@ def captions_cARCKHÉ(words, s, e, y=968):
     return "".join(out)
 
 
-# ----------------------------------------------------------------------------- LOOK 3: "ledger" (cara de notas de versêo).
+# ----------------------------------------------------------------------------- LOOK 3: "ledger" (cara de notas de versão).
 # Release-notes / blueprint feel: warm PAPER with a faint grid ↔ deep NAVY with a dot grid, one LIME statement card ~1/min.
 # Space Grotesk display, IBM Plex Mono labels, Instrument Serif italic accents. *word* = lime highlighter swipe on paper,
 # lime ink on navy. Captions = lower-left terminal line ("›" + words typing in + caret). Cuts = a lime bar wipes across.
@@ -427,7 +427,7 @@ def captions_ledger(words, s, e, x=110, y=950):
     return "".join(out)
 
 
-# ----------------------------------------------------------------------------- tema ARCKHÉ (padrêo)
+# ----------------------------------------------------------------------------- tema ARCKHÉ (padrão)
 # Aplicado na página final de cada cena: troca as cores e fontes fixas do kit de base pelas do DESIGN.md ARCKHÉ
 # (amarelo #FACC15, preto #0a0a14, títulos Sora, corpo Inter, código JetBrains Mono; sem serifa e sem condensada).
 _THEME_MAP = [
@@ -581,7 +581,7 @@ class Video:
         ins, flt, n = ["-i", silent, "-i", os.path.join(self.job, "vo.mp3")], [], 2
         flt.append(f"[1:a]{_loudnorm2(os.path.join(self.job, 'vo.mp3'))},aresample=48000,apad[vo]")
         mixes = ["[vo]"]
-        # Padrêo ARCKHÉ: sem som de movimento de tela (só voz + trilha baixa). FV_WHOOSH=1 liga o whoosh nos cortes.
+        # Padrão ARCKHÉ: sem som de movimento de tela (só voz + trilha baixa). FV_WHOOSH=1 liga o whoosh nos cortes.
         cuts = [sc["s"] for sc in self.scenes[1:] if sc["whoosh"]] if os.environ.get("FV_WHOOSH") == "1" else []
         for k, t in enumerate(cuts):
             ins += ["-i", sfx]; d = int(max(0, t - 0.12) * 1000)

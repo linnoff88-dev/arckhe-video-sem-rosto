@@ -1,4 +1,4 @@
-"""Vídeo sem rosto — teste de ~40 s (o próprio kit). Tempos = segundos da narraçêo (words.json)."""
+"""Vídeo sem rosto — teste de ~40 s (o próprio kit). Tempos = segundos da narração (words.json)."""
 import sys, os; sys.path.insert(0, os.path.expanduser("~/.claude/skills/arckhe-video-sem-rosto/scripts"))
 from fv import *
 J = os.path.dirname(os.path.abspath(__file__)); I = lambda n: os.path.join(J, "img", n + ".png"); C = lambda n: os.path.join(J, "cap", n)
@@ -21,7 +21,7 @@ v.scene(7.2, 14.3, "cream",
     + chip("Lê a fonte *oficial*", 10.49, 1250, 420, ico="book-open", anchor="left")
     + chip("Escreve o *roteiro*", 11.96, 1250, 580, ico="file-text", anchor="left"))
 
-# 3 portêo — cartêo amarelo
+# 3 portão — cartão amarelo
 v.scene(14.3, 21.4, "orange", big_card([("Você aprova.", 14.5), ("Depois, a *voz*.", 15.9), ("Na sua máquina.", 18.2)]))
 
 # 4 cada frase vira uma cena — claro, quatro peças

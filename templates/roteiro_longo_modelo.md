@@ -11,10 +11,10 @@
 <Pergunta-gancho só depois do nome.> Neste vídeo eu mostro <o que dá para fazer> e como você monta <o primeiro X>.
 
 ### 0:25 — O que aconteceu
-<Quem lançou, quando, em que versêo — fato conferido. Nome da origem na tela: "GitHub · dono/repo".>
+<Quem lançou, quando, em que versão — fato conferido. Nome da origem na tela: "GitHub · dono/repo".>
 
 ### 0:50 — Antes × agora
-Antes: <limite do produto ORIGINAL — fila, regiêo, plano pago, um só fornecedor>.
+Antes: <limite do produto ORIGINAL — fila, região, plano pago, um só fornecedor>.
 Agora: <o que muda com esta ferramenta, em termos do que você consegue fazer>.
 
 ### 1:30 — Recurso 1: <nome como aparece na interface>
@@ -31,7 +31,7 @@ Se você quer o passo a passo de <tema>, como <o fluxo deste vídeo>, está tudo
 <Um bloco por recurso, mesmo formato.>
 
 ### 8:00 — Como instalar / rodar
-<Passos reais, na ordem, com o comando ou o botêo de cada um.>
+<Passos reais, na ordem, com o comando ou o botão de cada um.>
 
 ### 9:30 — Seu primeiro <X>, passo a passo
 <Do zero ao primeiro resultado, como se a pessoa estivesse acompanhando na tela.>
@@ -46,5 +46,5 @@ Se você quer o passo a passo de <tema>, como <o fluxo deste vídeo>, está tudo
 |---|---|
 | | |
 
-## Nêo conferido (fica fora da fala)
+## Não conferido (fica fora da fala)
 -

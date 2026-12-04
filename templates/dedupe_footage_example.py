@@ -1,6 +1,6 @@
-# Remove repetiçêo de imagem real (regras de reuso do YouTube): cada trecho de clipe aparece uma vez só.
+# Remove repetição de imagem real (regras de reuso do YouTube): cada trecho de clipe aparece uma vez só.
 # Scenes whose clip is tied to the line keep it; any later repeat is swapped for an unused segment of an official
-# clipe oficial que combine com aquela parte do vídeo. Os nomes em POOL sêo exemplos: troque pelos seus clipes.
+# clipe oficial que combine com aquela parte do vídeo. Os nomes em POOL são exemplos: troque pelos seus clipes.
 import re as _re, subprocess as _sp
 _DUR = {}
 def _dur(n):

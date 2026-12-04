@@ -143,7 +143,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O video-sem-rosto é um kit (uma "skill") que ensina o Claude Code a fazer vídeos explicativos na horizontal sem gravar nada: sem câmera, sem avatar. Serve para quem quer explicar uma ferramenta, um repositório ou uma novidade em vídeo sem aparecer e sem pagar serviço de voz. A voz é gerada no seu computador com uma voz clonada, e as cenas mostram a página real do site, imagens 3D e legenda sincronizada. Para usar, você precisa do Claude Code, ffmpeg, Python e do ARCKHÉvox (que faz a voz e a transcriçêo) rodando na máquina.</p>
+  <p>O video-sem-rosto é um kit (uma "skill") que ensina o Claude Code a fazer vídeos explicativos na horizontal sem gravar nada: sem câmera, sem avatar. Serve para quem quer explicar uma ferramenta, um repositório ou uma novidade em vídeo sem aparecer e sem pagar serviço de voz. A voz é gerada no seu computador com uma voz clonada, e as cenas mostram a página real do site, imagens 3D e legenda sincronizada. Para usar, você precisa do Claude Code, ffmpeg, Python e do ARCKHÉvox (que faz a voz e a transcrição) rodando na máquina.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -153,7 +153,7 @@
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/" alt="As etapas do kit: pesquisa, roteiro aprovado, voz local, prints reais, render 1080p60 e QC" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎙️ Voz local, conferida</h3><p>Chatterbox gera cada frase com a voz clonada; o Whisper local ouve, compara com o roteiro e manda gerar de novo a frase que saiu errada. Nenhuma API paga.</p></div>
-    <div class="card"><h3>🖼️ Print real com zoom</h3><p>O <code>capture.py</code> abre a página, acha o texto que a voz cita e devolve a posiçêo dele, para o zoom e o anel caírem exatamente ali.</p></div>
+    <div class="card"><h3>🖼️ Print real com zoom</h3><p>O <code>capture.py</code> abre a página, acha o texto que a voz cita e devolve a posição dele, para o zoom e o anel caírem exatamente ali.</p></div>
     <div class="card"><h3>✅ Portões de qualidade</h3><p>Nada é gerado antes do roteiro aprovado. No fim, o <code>qc.py</code> confere 1920x1080, 60 fps, bitrate, −14 LUFS e quadros pretos, e monta uma folha para olhar.</p></div>
   </div>
 </div></section>
@@ -161,7 +161,7 @@
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>Do link ao vídeo, em 8 etapas</h2>
-  <p class="sub">Voz, imagens e prints rodam em paralelo. As cenas sêo escritas lendo o tempo de cada palavra no <code>words.json</code>.</p>
+  <p class="sub">Voz, imagens e prints rodam em paralelo. As cenas são escritas lendo o tempo de cada palavra no <code>words.json</code>.</p>
   <div class="flow">
     <span>Pesquisa da fonte oficial</span><span class="arr">→</span>
     <span>Roteiro</span><span class="arr">→</span>
@@ -173,7 +173,7 @@
     <span>QC</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>3 looks</h3><p><strong>reel</strong> (papel ↔ preto, chips, 3D), <strong>cARCKHÉ</strong> (imagem real primeiro, letterbox) e <strong>ledger</strong> (notas de versêo, contadores). Alterne entre vídeos.</p></div>
+    <div class="card"><h3>3 looks</h3><p><strong>reel</strong> (papel ↔ preto, chips, 3D), <strong>cARCKHÉ</strong> (imagem real primeiro, letterbox) e <strong>ledger</strong> (notas de versão, contadores). Alterne entre vídeos.</p></div>
     <div class="card"><h3>Tema ARCKHÉ</h3><p>Preto <code>#0a0a14</code>, papel claro, amarelo <code>#6C67BD</code>, títulos Sora e corpo Inter, aplicados nos três looks. <code>FV_THEME=original</code> volta à paleta creme/laranja.</p></div>
     <div class="card"><h3>Som limpo</h3><p>Só a voz, a −14 LUFS, e uma trilha opcional baixa. Sem whoosh nos cortes (<code>FV_WHOOSH=1</code> liga, se quiser).</p></div>
   </div>
@@ -186,10 +186,10 @@
   <div class="grid g3">
     <div class="card"><h3>Python 3 + ffmpeg</h3><p>Motor das cenas e encode do vídeo.</p><pre><span class="c"># Ubuntu</span>
 <span class="k">sudo apt install</span> python3-venv ffmpeg</pre></div>
-    <div class="card"><h3>ARCKHÉvox (voz e transcriçêo)</h3><p>Projeto aberto do ARCKHÉ que traz o worker do Chatterbox e um <code>venv</code> com faster-whisper. O kit usa os dois por caminho (<code>ARCKHÉVOX_DIR</code> muda o local).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ARCKHÉvox</span> ~/projetos/ARCKHÉvox
+    <div class="card"><h3>ARCKHÉvox (voz e transcrição)</h3><p>Projeto aberto do ARCKHÉ que traz o worker do Chatterbox e um <code>venv</code> com faster-whisper. O kit usa os dois por caminho (<code>ARCKHÉVOX_DIR</code> muda o local).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ARCKHÉvox</span> ~/projetos/ARCKHÉvox
 <span class="k">cd</span> ~/projetos/ARCKHÉvox && <span class="k">python3 -m venv</span> venv
 venv/bin/pip install faster-whisper soundfile numpy</pre></div>
-    <div class="card"><h3>Chatterbox (gera a voz)</h3><p>Modelo aberto de voz que clona a voz de um áudio curto. Roda num ambiente conda próprio (<code>CHATTERBOX_PYTHON</code> muda o caminho).</p><pre><span class="c"># Miniconda (se nêo tiver): https://docs.anaconda.com/miniconda/ — instala em ~/miniconda3</span>
+    <div class="card"><h3>Chatterbox (gera a voz)</h3><p>Modelo aberto de voz que clona a voz de um áudio curto. Roda num ambiente conda próprio (<code>CHATTERBOX_PYTHON</code> muda o caminho).</p><pre><span class="c"># Miniconda (se não tiver): https://docs.anaconda.com/miniconda/ — instala em ~/miniconda3</span>
 <span class="c"># outro lugar: export CHATTERBOX_PYTHON=.../envs/chatterbox/bin/python3</span>
 <span class="k">conda create</span> -n chatterbox python=3.11 -y
 ~/miniconda3/envs/chatterbox/bin/pip install chatterbox-tts soundfile</pre></div>
@@ -199,7 +199,7 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
     <div class="card"><h3>Codex CLI (opcional)</h3><p>Gera as imagens 3D pela assinatura do ChatGPT (sem API): <code>npm i -g @openai/codex</code> e <code>codex login</code>. Sem ele: <code>FV_IMG=flux</code> se você tiver um servidor flux2-klein local, ou faça o vídeo só com prints, logos e ícones.</p><pre><span class="k">codex</span> login</pre></div>
     <div class="card"><h3>GPU (recomendado)</h3><p>Voz e Whisper rodam bem mais rápido em GPU; os dois caem para CPU se precisar.</p><pre><span class="k">nvidia-smi</span></pre></div>
   </div>
-  <div class="card" style="margin-top:18px"><h3>Termos que aparecem no guia</h3><p><strong>Whisper</strong>: modelo que transcreve fala; aqui ele ouve cada frase para medir se saiu certa e marcar o tempo de cada palavra. <strong>LUFS</strong>: medida de volume percebido; −14 é o padrêo do YouTube. <strong>Folha de contato (stills)</strong>: uma imagem com vários quadros do vídeo, para conferir tudo de uma vez. <strong>Look</strong>: o estilo visual do vídeo — <em>reel</em> (padrêo), <em>cARCKHÉ</em> (imagem real em tela cheia, faixas pretas de cARCKHÉ) ou <em>ledger</em> (cara de notas de versêo); escolha com <code>Video(job, look="cARCKHÉ")</code>. <strong>flux2-klein</strong>: gerador de imagem que roda local; o kit chama em <code>localhost:8000</code> (<code>FV_FLUX_URL</code>) só se você tiver esse servidor.</p><p>Na 1ª execuçêo o Whisper large-v3 (~3 GB) e o Chatterbox baixam os pesos dos modelos. Se o Playwright reclamar de biblioteca do sistema: <code>sudo .venv/bin/python -m playwright install-deps chromium</code>.</p></div>
+  <div class="card" style="margin-top:18px"><h3>Termos que aparecem no guia</h3><p><strong>Whisper</strong>: modelo que transcreve fala; aqui ele ouve cada frase para medir se saiu certa e marcar o tempo de cada palavra. <strong>LUFS</strong>: medida de volume percebido; −14 é o padrão do YouTube. <strong>Folha de contato (stills)</strong>: uma imagem com vários quadros do vídeo, para conferir tudo de uma vez. <strong>Look</strong>: o estilo visual do vídeo — <em>reel</em> (padrão), <em>cARCKHÉ</em> (imagem real em tela cheia, faixas pretas de cARCKHÉ) ou <em>ledger</em> (cara de notas de versão); escolha com <code>Video(job, look="cARCKHÉ")</code>. <strong>flux2-klein</strong>: gerador de imagem que roda local; o kit chama em <code>localhost:8000</code> (<code>FV_FLUX_URL</code>) só se você tiver esse servidor.</p><p>Na 1ª execução o Whisper large-v3 (~3 GB) e o Chatterbox baixam os pesos dos modelos. Se o Playwright reclamar de biblioteca do sistema: <code>sudo .venv/bin/python -m playwright install-deps chromium</code>.</p></div>
 </div></section>
 
 <section id="guia"><div class="wrap">
@@ -216,18 +216,18 @@ venv/bin/pip install faster-whisper soundfile numpy</pre></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Ajuste o perfil</h3>
-    <p>O <code>PROFILE.md</code> guarda voz, chamada para açêo, visual e palavras proibidas; a skill lê antes de cada vídeo. Ele vem com o perfil do ARCKHÉ (chamada para o ARCKHÉ AI, publicaçêo pelo yt-pubx, avisos no bot): troque nome, chamada, canal e regras pelos seus. Os passos de publicaçêo do <code>SKILL.md</code> que citam ferramentas do ARCKHÉ sêo opcionais.</p>
+    <p>O <code>PROFILE.md</code> guarda voz, chamada para ação, visual e palavras proibidas; a skill lê antes de cada vídeo. Ele vem com o perfil do ARCKHÉ (chamada para o ARCKHÉ AI, publicação pelo yt-pubx, avisos no bot): troque nome, chamada, canal e regras pelos seus. Os passos de publicação do <code>SKILL.md</code> que citam ferramentas do ARCKHÉ são opcionais.</p>
 <pre><span class="k">nano</span> PROFILE.md   <span class="c"># seu nome, sua voz, sua chamada (~3:00 e no fim), seu canal</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Peça o vídeo no Claude Code</h3>
-    <p>O agente pesquisa a fonte oficial, escreve <code>script.txt</code> e o roteiro com tempos, e para esperando sua aprovaçêo. Depois do seu "ok", ele mesmo roda os passos 4 a 7; os comandos abaixo servem para rodar à mêo ou entender o que acontece.</p>
+    <p>O agente pesquisa a fonte oficial, escreve <code>script.txt</code> e o roteiro com tempos, e para esperando sua aprovação. Depois do seu "ok", ele mesmo roda os passos 4 a 7; os comandos abaixo servem para rodar à mão ou entender o que acontece.</p>
 <pre><span class="s">faz um vídeo sem rosto sobre https://github.com/dono/projeto — uns 8 minutos, me mostra o roteiro antes</span></pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>À mêo: pasta do vídeo e voz com tempo por palavra</h3>
+    <h3>À mão: pasta do vídeo e voz com tempo por palavra</h3>
     <p>Para rodar sem o agente, comece pelo exemplo de ~40 s (ele traz a marca ARCKHÉ no texto das cenas: troque no <code>job.py</code>). O <code>tts.py</code> lê <code>$P/script.txt</code> e gera <code>vo.mp3</code>, <code>words.json</code> e <code>vo_qc.json</code> (semelhança de cada frase).</p>
 <pre>P=~/videos/teste; <span class="k">mkdir -p</span> $P/{img,cap}
 <span class="k">cp</span> templates/exemplo_30s.py $P/job.py && <span class="k">cp</span> templates/exemplo_30s.txt $P/script.txt
@@ -243,7 +243,7 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python scripts/capture.py <span class
 
   <div class="step"><div class="b">6</div><div>
     <h3>Cenas, conferência e render</h3>
-    <p>O <code>job.py</code> do exemplo usa <code>img/d_clap.png</code>, <code>img/d_monitor.png</code> e <code>cap/gh.png</code> (gerados no passo 5). Os tempos das cenas sêo os da voz do exemplo: com a sua voz, ajuste os <code>v.scene(início, fim, …)</code> lendo o <code>words.json</code>. Vídeo longo: <code>templates/job_full_template.py</code>. Primeiro a folha de cenas, depois o render.</p>
+    <p>O <code>job.py</code> do exemplo usa <code>img/d_clap.png</code>, <code>img/d_monitor.png</code> e <code>cap/gh.png</code> (gerados no passo 5). Os tempos das cenas são os da voz do exemplo: com a sua voz, ajuste os <code>v.scene(início, fim, …)</code> lendo o <code>words.json</code>. Vídeo longo: <code>templates/job_full_template.py</code>. Primeiro a folha de cenas, depois o render.</p>
 <pre>TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py stills   <span class="c"># out/stills.jpg</span>
 TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class="c"># out/video-sem-rosto-teste.mp4</span></pre>
   </div></div>
@@ -260,12 +260,12 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
   <h2>Dois vídeos feitos com o kit, em dois looks</h2>
   <p class="sub">Voz local, tema ARCKHÉ, 1080p60, −14,3 LUFS. <a href="https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1" target="_blank" rel="noopener">Baixe os dois em 1080p60 na release 1.0.1</a>.</p>
   <div class="ex" style="margin-bottom:22px">
-    <figure><video controls preload="none" playsinline poster="assets/exemplo-reel.jpg" aria-label="Vídeo de exemplo 1" style="width:100%;display:block;aspect-ratio:16/9;background:#000"><source src="assets/exemplo-reel.mp4" type="video/mp4"></video><figcaption>Exemplo 1 · look <strong>reel</strong> (padrêo): o próprio kit em ~40 s — papel ↔ preto, render 3D, chips e legenda karaokê.</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="assets/exemplo-reel.jpg" aria-label="Vídeo de exemplo 1" style="width:100%;display:block;aspect-ratio:16/9;background:#000"><source src="assets/exemplo-reel.mp4" type="video/mp4"></video><figcaption>Exemplo 1 · look <strong>reel</strong> (padrão): o próprio kit em ~40 s — papel ↔ preto, render 3D, chips e legenda karaokê.</figcaption></figure>
     <figure><video controls preload="none" playsinline poster="assets/exemplo-ledger.jpg" aria-label="Vídeo de exemplo 2" style="width:100%;display:block;aspect-ratio:16/9;background:#000"><source src="assets/exemplo-ledger.mp4" type="video/mp4"></video><figcaption>Exemplo 2 · look <strong>ledger</strong>: o yt-pubx em ~35 s — terminal, lista de mudanças, passos numerados e legenda de terminal.</figcaption></figure>
   </div>
   <p class="sub" style="margin:0 0 14px">Abaixo: a folha de contato e um quadro do exemplo 1.</p>
   <div class="ex">
-    <figure><img src="assets/ex1.jpg" alt="Folha com 16 quadros do vídeo de teste" loading="lazy"><figcaption>Folha de contato gerada pelo <code>qc.py</code>: papel ↔ preto, cartêo amarelo, print real, legenda karaokê.</figcaption></figure>
+    <figure><img src="assets/ex1.jpg" alt="Folha com 16 quadros do vídeo de teste" loading="lazy"><figcaption>Folha de contato gerada pelo <code>qc.py</code>: papel ↔ preto, cartão amarelo, print real, legenda karaokê.</figcaption></figure>
     <figure><img src="assets/ex2.jpg" alt="Quadro do vídeo de teste com chips Título, Print real, Imagem 3D e Legenda" loading="lazy"><figcaption>Cena "Cada frase, uma cena": cada etiqueta entra no tempo da palavra falada.</figcaption></figure>
   </div>
 </div></section>
@@ -273,9 +273,9 @@ TMPDIR=$(mktemp -d /tmp/fv.XXXX) .venv/bin/python $P/job.py          <span class
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>O que vem depois</h2>
-  <p class="sub">O kit já faz o vídeo inteiro. Os próximos passos sêo de integraçêo com o que o ARCKHÉ já usa.</p>
+  <p class="sub">O kit já faz o vídeo inteiro. Os próximos passos são de integração com o que o ARCKHÉ já usa.</p>
   <div class="phase"><div class="tag">1.0 · feito</div><div class="d"><strong>Kit funcionando</strong><span>Voz local conferida, tema ARCKHÉ, 3 looks, QC, exemplo de 40 s, setup com autoteste.</span></div></div>
-  <div class="phase"><div class="tag">próximo</div><div class="d"><strong>Thumbs e descriçêo num script</strong><span>Hoje o agente faz as thumbs e a descriçêo com capítulos seguindo o SKILL.md; o próximo passo é um script que faz isso sozinho.</span></div></div>
+  <div class="phase"><div class="tag">próximo</div><div class="d"><strong>Thumbs e descrição num script</strong><span>Hoje o agente faz as thumbs e a descrição com capítulos seguindo o SKILL.md; o próximo passo é um script que faz isso sozinho.</span></div></div>
   <div class="phase"><div class="tag">depois</div><div class="d"><strong>EN/ES num comando</strong><span>Traduzir o <code>script.txt</code>, gerar a voz em <code>FV_LANG=en|es</code> e reaproveitar as cenas.</span></div></div>
 </div></section>
 

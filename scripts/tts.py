@@ -1,9 +1,9 @@
-"""Narraçêo LOCAL com tempo por palavra — sem API.
+"""Narração LOCAL com tempo por palavra — sem API.
 Uso: python3 tts.py <job_dir>   (lê <job>/script.txt -> vo.mp3, words.json [[palavra, início, fim], …], vo_qc.json)
 
 Como funciona:
   1. Divide o roteiro em batidas (linha em branco) e frases (≤ 160 caracteres).
-  2. Chatterbox (ARCKHÉvox, GPU) gera cada frase com a voz clonada de FV_VOICE (padrêo: nei).
+  2. Chatterbox (ARCKHÉvox, GPU) gera cada frase com a voz clonada de FV_VOICE (padrão: nei).
   3. Whisper large-v3 local ouve cada frase, mede a semelhança com o texto e dá o tempo de cada palavra.
      Frase abaixo de FV_MIN_SIM (0,80) é gerada de novo (até 2 vezes); se continuar ruim, para com erro.
   4. Junta tudo com pausas (0,28 s entre frases, 0,55 s entre batidas) e grava vo.mp3 + words.json.
@@ -24,7 +24,7 @@ MIN_SIM = float(os.environ.get("FV_MIN_SIM", "0.80"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 for need in (CB_PY, VOX_PY, REF):
     if not os.path.exists(need):
-        dica = " — defina FV_VOICE=/caminho/sua-voz.wav" if need == REF else " (ver README › Instalaçêo)"
+        dica = " — defina FV_VOICE=/caminho/sua-voz.wav" if need == REF else " (ver README › Instalação)"
         raise SystemExit(f"Falta: {need}{dica}")
 
 job = os.path.abspath(sys.argv[1])

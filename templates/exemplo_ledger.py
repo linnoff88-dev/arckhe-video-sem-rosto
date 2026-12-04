@@ -1,4 +1,4 @@
-"""Exemplo 2 — yt-pubx em ~35 s, look "ledger". Tempos = segundos da narraçêo (words.json)."""
+"""Exemplo 2 — yt-pubx em ~35 s, look "ledger". Tempos = segundos da narração (words.json)."""
 import sys, os
 sys.path.insert(0, os.path.expanduser("~/.claude/skills/arckhe-video-sem-rosto/scripts"))
 sys.path.insert(0, os.path.expanduser("~/.claude/skills/arckhe-video-sem-rosto/templates"))
@@ -21,11 +21,11 @@ v.scene(6.2, 11.0, "paper",
 v.scene(11.0, 16.6, "navy",
     mono("Codex · pela assinatura", 11.05, 110, 90, dark=True)
     + lhead("Ele escreve *tudo*", 11.1, y=150, size=92, dark=True)
-    + loglist([("Título", 12.35, "feat"), ("Descriçêo", 13.01, "feat"), ("Tags", 13.89, "feat"), ("Arte da *thumb*", 15.23, "feat")],
+    + loglist([("Título", 12.35, "feat"), ("Descrição", 13.01, "feat"), ("Tags", 13.89, "feat"), ("Arte da *thumb*", 15.23, "feat")],
               110, 330, w=1100, dark=True, size=40))
 
-# 4 publica — cartêo de afirmaçêo
-v.scene(16.6, 23.6, "lime", statement([("Publica no canal.", 16.9), ("Público, nêo listado,", 19.3), ("privado ou *agendado*.", 21.14)], size=112))
+# 4 publica — cartão de afirmação
+v.scene(16.6, 23.6, "lime", statement([("Publica no canal.", 16.9), ("Público, não listado,", 19.3), ("privado ou *agendado*.", 21.14)], size=112))
 
 # 5 na sua máquina
 v.scene(23.6, 29.7, "paper",
