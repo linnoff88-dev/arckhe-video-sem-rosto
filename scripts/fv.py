@@ -346,10 +346,10 @@ window.__ready = async () => { await document.fonts.ready; const vs = [...docume
   await Promise.all(vs.map(v => v.readyState >= 2 ? null : new Promise(r => { v.addEventListener('loadeddata', r, {once: true}); setTimeout(r, 8000); }))); };"""
 
 
-# ----------------------------------------------------------------------------- LOOK 2: "cARCKHÉ" — para o vídeo não parecer
+# ----------------------------------------------------------------------------- LOOK 2: "cinema" — para o vídeo não parecer
 # sempre o mesmo modelo. Footage-first, dark warm palette, serif display +
-# mono labels, subtitle captions (no pill), light-leak cuts, letterbox. Use Video(..., look="cARCKHÉ") with bg "film" | "warm" | "ink".
-CARCKHÉ_CSS = """
+# mono labels, subtitle captions (no pill), light-leak cuts, letterbox. Use Video(..., look="cinema") with bg "film" | "warm" | "ink".
+Cinema_CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=block');
 .film{background:#060505} .warm{background:radial-gradient(ellipse at 70% 30%,#3b2a17 0%,#16110c 55%,#0b0907 100%)}
 .ink{background:radial-gradient(ellipse at 30% 70%,#1d1f24 0%,#0c0d10 70%)}
@@ -366,7 +366,7 @@ CARCKHÉ_CSS = """
 """
 
 
-def captions_cARCKHÉ(words, s, e, y=968):
+def captions_cinema(words, s, e, y=968):
     """Subtitle-style captions: centred white serif-free text with soft shadow, words brighten as spoken; amber on numbers."""
     out = []
     chunks = caption_chunks(words, max_words=5)
@@ -488,9 +488,9 @@ class Video:
         return ARCKHÉ_theme(h) if THEME == "ARCKHÉ" else h
 
     def _html(self, sc):
-        if self.look == "cARCKHÉ":
-            cap = captions_cARCKHÉ(self.words, sc["s"], sc["e"]) if sc["caps"] else ""
-            return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CARCKHÉ_CSS}</style><style>{CSS}</style></head><body>"
+        if self.look == "cinema":
+            cap = captions_cinema(self.words, sc["s"], sc["e"]) if sc["caps"] else ""
+            return (f"<!doctype html><html><head><meta charset='utf-8'><style>{Cinema_CSS}</style><style>{CSS}</style></head><body>"
                     f"<div class='stage {sc['bg']}'><div class='stage filmin' style='--at:{ms(sc['s'])}'>{sc['body']}</div>"
                     f"<div class='leak' style='--at:{ms(sc['s'] - 0.25)}'></div>{cap}</div><script>{SEEK_JS}</script></body></html>")
         if self.look == "ledger":

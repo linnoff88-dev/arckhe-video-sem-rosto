@@ -29,7 +29,7 @@ O agente pesquisa a fonte oficial, escreve o roteiro, você aprova, a voz é ger
 - 🎙️ **Voz local** (Chatterbox, voz clonada) com tempo de cada palavra medido por Whisper local — **nenhuma API paga**.
 - 🎨 **Tema ARCKHÉ AI**: preto `#0a0a14`, papel claro, amarelo `#FACC15`, títulos Sora, corpo Inter.
 - 🖼️ **Prints reais**: abre a página, acha o texto que a voz cita e dá zoom nele.
-- 🎬 **3 looks** (reel, carckhe, ledger) para os vídeos não parecerem todos iguais.
+- 🎬 **3 looks** (reel, cinema, ledger) para os vídeos não parecerem todos iguais.
 - ✅ **Portões**: roteiro aprovado antes da voz; frase mal falada é gerada de novo; QC técnico no fim.
 
 Teste incluído: um vídeo de ~40 s sobre o próprio kit (`templates/exemplo_30s.py`).
@@ -151,7 +151,7 @@ No texto: `*palavra*` = destaque (amarelo no escuro, marca-texto no claro), `_pa
 
 ### Looks
 - **reel** (padrão): papel ↔ preto, chips, render 3D, legenda karaokê.
-- **carckhe**: `Video(job, look="carckhe")` + `templates/pieces_carckhe.py` — imagem real primeiro, Ken Burns lento, letterbox, chamadas apontando para o produto.
+- **cinema**: `Video(job, look="cinema")` + `templates/pieces_cinema.py` — imagem real primeiro, Ken Burns lento, letterbox, chamadas apontando para o produto.
 - **ledger**: `Video(job, look="ledger")` + `templates/pieces_ledger.py` — notas de versão, contadores, linhas de changelog.
 
 `FV_THEME=arckhe` (padrão) aplica as cores e fontes ARCKHÉ AI nos três. `FV_THEME=original` volta para a paleta creme/laranja do kit de base.
@@ -185,7 +185,7 @@ O que o kit traz de novo em relação ao que já temos: **voz local com tempo po
 |---|---|---|
 | **explicavideos** (perfil `sem_avatar`, 2.23.11) | Versão sem avatar sem depender de gravar no HeyGen: a voz sai do Chatterbox local em minutos | Hoje a versão sem avatar ainda usa a voz do avatar gravado; aqui não há gravação nenhuma |
 | **Vídeo de projeto/guia no portal** (repos `linnoff88-dev/*`) | Cada repo novo ganha um vídeo de 2–5 min com prints reais do GitHub e do guia, sem custo de HeyGen | Encaixa no fim do `projetos-landing-guia` / `atualiza-portal` |
-| **refazvideo** | Alternativa quando não há OK para avatar: mesmo roteiro, voz `nei` local, look `carckhe` | Vídeo de base continua sem crédito escrito |
+| **refazvideo** | Alternativa quando não há OK para avatar: mesmo roteiro, voz `nei` local, look `cinema` | Vídeo de base continua sem crédito escrito |
 | **Notícia de ferramenta (ARCKHÉ AI.VIDEOS, lives4)** | "Saiu X" vira vídeo de 5–8 min no mesmo dia: pesquisa → roteiro → render, com print do anúncio | Bom para o volume diário sem gastar crédito de avatar |
 | **Versões EN/ES** | `arckhe-traduz` no `script.txt` + `FV_LANG=en|es` — refaz voz e legenda sem regravar nada | ES segue a fila `fila_es.py` |
 | **videos-cursos-arckhe** | Vídeo de trilha/módulo com print da página do curso e zoom no passo | Looks `ledger`/`reel` combinam com aula |
@@ -207,7 +207,7 @@ scripts/tts.py, _align.py   voz local + tempo por palavra + nova geração da fr
 scripts/images.py           renders 3D (Codex pela assinatura; flux local de reserva)
 scripts/capture.py          print de página inteira + caixas de texto
 scripts/qc.py               QC técnico + folha de contato
-templates/                  exemplo de 30 s, modelo de roteiro longo, job longo, peças dos looks carckhe/ledger, telas de app
+templates/                  exemplo de 30 s, modelo de roteiro longo, job longo, peças dos looks cinema/ledger, telas de app
 sfx/                        whoosh/pop/tick (desligados por padrão)
 assets/proof/               prints opcionais para a chamada (página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto, depoimentos)
 ```

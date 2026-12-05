@@ -51,7 +51,7 @@ recursos → como instalar/rodar → o primeiro uso, passo a passo → chamada 2
 ## Nunca o mesmo molde duas vezes
 Três looks — alternar entre vídeos e variar o layout dentro de cada um (nunca o mesmo layout 3× seguidas):
 - **LOOK 1 "reel"** (padrão): papel ↔ preto, Sora + palavra amarela, render 3D, chips, legenda karaokê.
-- **LOOK 2 "cARCKHÉ"**: `Video(..., look="cARCKHÉ")` + `templates/pieces_cARCKHÉ.py` — imagem real primeiro, Ken Burns lento,
+- **LOOK 2 "cinema"**: `Video(..., look="cinema")` + `templates/pieces_cinema.py` — imagem real primeiro, Ken Burns lento,
   letterbox, chamadas apontando para o produto, legenda de rodapé.
 - **LOOK 3 "ledger"**: `Video(..., look="ledger")` + `templates/pieces_ledger.py` — cara de notas de versão, contadores,
   linhas de changelog, marca-texto amarelo.

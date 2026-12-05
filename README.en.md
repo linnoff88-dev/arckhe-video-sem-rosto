@@ -27,7 +27,7 @@ The agent researches the official source, writes the script, you approve it, the
 - 🎙️ **Local voice** (Chatterbox, cloned voice) with the timing of each word measured by local Whisper, **no paid API**.
 - 🎨 **ARCKHÉ theme**: black `#0a0a14`, light paper, yellow `#FACC15`, Sora headings, Inter body.
 - 🖼️ **Real screenshots**: opens the page, finds the text the voice quotes and zooms in on it.
-- 🎬 **3 looks** (reel, cARCKHÉ, ledger) so the videos don't all look the same.
+- 🎬 **3 looks** (reel, cinema, ledger) so the videos don't all look the same.
 - ✅ **Gates**: script approved before the voice; a badly spoken sentence is regenerated; technical QC at the end.
 
 Included test: a ~40 s video about the kit itself (`templates/exemplo_30s.py`).
@@ -149,7 +149,7 @@ In text: `*word*` = highlight (yellow on dark, marker-pen on light), `_word_` = 
 
 ### Looks
 - **reel** (default): paper ↔ black, chips, 3D render, karaoke caption.
-- **cARCKHÉ**: `Video(job, look="cARCKHÉ")` + `templates/pieces_cARCKHÉ.py` — real image first, slow Ken Burns, letterbox, callouts pointing at the product.
+- **cinema**: `Video(job, look="cinema")` + `templates/pieces_cinema.py` — real image first, slow Ken Burns, letterbox, callouts pointing at the product.
 - **ledger**: `Video(job, look="ledger")` + `templates/pieces_ledger.py` — release notes, counters, changelog lines.
 
 `FV_THEME=ARCKHÉ` (default) applies the ARCKHÉ colours and fonts to all three. `FV_THEME=original` goes back to the cream/orange palette of the base kit.
@@ -183,7 +183,7 @@ What the kit brings that is new compared with what we already have: **local voic
 |---|---|---|
 | **explicavideos** (`sem_avatar` profile, 2.23.11) | A no-avatar version without depending on recording in HeyGen: the voice comes from local Chatterbox in minutes | Today the no-avatar version still uses the recorded avatar's voice; here there is no recording at all |
 | **Project/guide video on the portal** (`linnoff88-dev/*` repos) | Each new repo gets a 2–5 min video with real screenshots of GitHub and the guide, at no HeyGen cost | Fits at the end of `projetos-landing-guia` / `atualiza-portal` |
-| **refazvideo** | Alternative when there is no OK for an avatar: same script, local `nei` voice, `cARCKHÉ` look | The base video still carries no written credit |
+| **refazvideo** | Alternative when there is no OK for an avatar: same script, local `nei` voice, `cinema` look | The base video still carries no written credit |
 | **Tool news (ARCKHÉ.VIDEOS, lives4)** | "X is out" becomes a 5–8 min video the same day: research → script → render, with a screenshot of the announcement | Good for daily volume without spending avatar credit |
 | **EN/ES versions** | `ARCKHÉ-traduz` on `script.txt` + `FV_LANG=en|es` — redoes voice and captions without re-recording anything | ES follows the `fila_es.py` queue |
 | **videos-cursos-ARCKHÉ** | Track/module video with a screenshot of the course page and zoom on the step | `ledger`/`reel` looks suit a lesson |
@@ -205,7 +205,7 @@ scripts/tts.py, _align.py   local voice + per-word timing + regeneration of a ba
 scripts/images.py           3D renders (Codex via subscription; local flux as fallback)
 scripts/capture.py          full-page screenshot + text boxes
 scripts/qc.py               technical QC + contact sheet
-templates/                  30 s example, long script template, long job, cARCKHÉ/ledger look pieces, app screens
+templates/                  30 s example, long script template, long job, cinema/ledger look pieces, app screens
 sfx/                        whoosh/pop/tick (off by default)
 assets/proof/               optional screenshots for the call to action (ARCKHÉ AI page, testimonials)
 ```

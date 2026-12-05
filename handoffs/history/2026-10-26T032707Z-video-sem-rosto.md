@@ -20,10 +20,10 @@ Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉ AI-mono) — pr
 - Sem fonte do kit original em nada — regra feedback-projeto-sem-fonte.
 - ElevenLabs e OpenRouter removidos; voz/whisper locais — regra de nenhuma API sem autorização.
 - Whoosh desligado por padrão (FV_WHOOSH=1 liga) — regra D7 do ARCKHÉ-design.
-- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "CARCKHÉ com IA" de outra sessão sem commit desde 25/10 01:27.
+- Portal feito em worktree e PRO adiado — `~/projetos/portal` tem lote "Cinema com IA" de outra sessão sem commit desde 25/10 01:27.
 
 ## Não fazer (restrições e travas)
-- Não rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote CARCKHÉ com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
+- Não rodar `publica.sh` nem editar `~/projetos/portal` enquanto o lote Cinema com IA estiver sem commit — fonte: `~/projetos/wifi/pendencias.md`
 - Não citar o autor/site de origem do kit — fonte: `~/.claude/projects/-home-nmaldaner-projetos-wifi/memory/feedback_projeto_sem_fonte.md`
 - Não usar ElevenLabs/OpenRouter/qualquer API sem autorização — fonte: `CLAUDE.md`
 - Não consultar Vercel — fonte: `~/.claude/CLAUDE.md`
@@ -49,7 +49,7 @@ Kit pronto e publicado. Falta só o PRO (ARCKHÉbuscas + ARCKHÉ AI-mono) — pr
 - Worktrees / branches abertos: nenhum (worktree do portal removida)
 
 ## Perguntas abertas e adiados
-- Aberta: o lote "CARCKHÉ com IA" (cursos 375+) em `~/projetos/portal` é do Nei? commitar, descartar ou esperar?
+- Aberta: o lote "Cinema com IA" (cursos 375+) em `~/projetos/portal` é do Nei? commitar, descartar ou esperar?
 - Adiado: PRO do video-sem-rosto — depende da resposta acima
 
 ## Pela metade
@@ -66,7 +66,7 @@ Quando o Nei responder sobre o lote do portal e ele estiver commitado/descartado
 
 ## Perguntas-teste
 1. Qual é a tarefa atual e o critério de pronto? → publicar no PRO via publica.sh — fonte: `~/projetos/wifi/pendencias.md` — chave: `publica.sh`
-2. Qual foi a última decisão e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `CARCKHÉ com IA`
+2. Qual foi a última decisão e por quê? → portal via worktree e PRO adiado pelo lote sujo — fonte: `~/projetos/wifi/pendencias.md` — chave: `Cinema com IA`
 3. O que não pode mudar? → não citar fonte do kit; sem API — fonte: `CLAUDE.md` — chave: `fonte`
 4. O que está pela metade? → PRO (ARCKHÉbuscas + ARCKHÉ AI-mono) — fonte: `~/projetos/wifi/pendencias.md` — chave: `PRO`
 5. Qual é a próxima ação, por quê, e precisa de aprovação? → enrichment + publica.sh depois da resposta do Nei sobre o lote — fonte: `~/projetos/wifi/pendencias.md` — chave: `enrichment`
