@@ -15,7 +15,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 | Ejemplo 1 — look reel: el propio kit (~40 s) | Ejemplo 2 — look ledger: yt-pubx (~35 s) |
 |---|---|
-| [![Ejemplo 1 — look reel: el propio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-reel.mp4) | [![Ejemplo 2 — look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-ledger.mp4) |
+| [![Ejemplo 1 — look reel: el propio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-reel.mp4/) | [![Ejemplo 2 — look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-ledger.mp4/) |
 
 Haz clic en la imagen para abrir el video (narración en portugués). En 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Los dos salen de `templates/exemplo_30s.py` y `templates/exemplo_ledger.py`.
 

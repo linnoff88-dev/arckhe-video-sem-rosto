@@ -17,7 +17,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 | Exemplo 1 — look reel: o próprio kit (~40 s) | Exemplo 2 — look ledger: yt-pubx (~35 s) |
 |---|---|
-| [![Exemplo 1 — look reel: o próprio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-reel.mp4) | [![Exemplo 2 — look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-ledger.mp4) |
+| [![Exemplo 1 — look reel: o próprio kit (~40 s)](guia/assets/exemplo-reel.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-reel.mp4/) | [![Exemplo 2 — look ledger: yt-pubx (~35 s)](guia/assets/exemplo-ledger.jpg)](https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/assets/exemplo-ledger.mp4/) |
 
 Clique na imagem para abrir o vídeo. Em 1080p60: [release 1.0.1](https://github.com/linnoff88-dev/arckhe-video-sem-rosto/releases/tag/v1.0.1). Os dois saem de `templates/exemplo_30s.py` e `templates/exemplo_ledger.py`.
 
@@ -82,7 +82,7 @@ bash setup.sh          # cria .venv, instala Playwright+Chromium, confere voz/Wh
                        # tem que terminar com: SELFTEST PASS
 ```
 
-Deixe a voz fixa no shell (`echo 'export FV_VOICE=~/minha-voz.wav' >> ~/.bashrc`) e edite o `PROFILE.md`: ele vem com o perfil do ARCKHÉ AI (chamada para o https://linnoff88-dev.github.io/arckhe-video-sem-rosto, publicação pelo yt-pubx, avisos no bot) — troque nome, chamada, canal e regras pelos seus. Na 1ª execução o Whisper large-v3 (~3 GB) e o Chatterbox baixam os pesos. Se o Playwright pedir bibliotecas do sistema: `sudo .venv/bin/python -m playwright install-deps chromium`.
+Deixe a voz fixa no shell (`echo 'export FV_VOICE=~/minha-voz.wav' >> ~/.bashrc`) e edite o `PROFILE.md`: ele vem com o perfil do ARCKHÉ AI (chamada para o https://linnoff88-dev.github.io/arckhe-video-sem-rosto,/ publicação pelo yt-pubx, avisos no bot) — troque nome, chamada, canal e regras pelos seus. Na 1ª execução o Whisper large-v3 (~3 GB) e o Chatterbox baixam os pesos. Se o Playwright pedir bibliotecas do sistema: `sudo .venv/bin/python -m playwright install-deps chromium`.
 
 O `setup.sh` cria o link `~/.claude/skills/video-sem-rosto → este repo`. A partir daí, no Claude Code:
 
@@ -145,7 +145,7 @@ Peças disponíveis:
 | `cursor_click(t0, t1, x0, y0, x1, y1)` | cursor que anda e clica |
 | `big_card([(texto, t), …])` | cartão amarelo de tela cheia (uma afirmação forte) |
 | `clip(mp4, t, x, y, w, start=, credit=)` | trecho mudo de vídeo oficial, com crédito curto |
-| `offer_page(t)` / `reviews_wall(t, dur)` | print da página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto / depoimentos (opcional, em `assets/proof/`) |
+| `offer_page(t)` / `reviews_wall(t, dur)` | print da página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto/ / depoimentos (opcional, em `assets/proof/`) |
 
 No texto: `*palavra*` = destaque (amarelo no escuro, marca-texto no claro), `_palavra_` = destaque secundário.
 
@@ -209,7 +209,7 @@ scripts/capture.py          print de página inteira + caixas de texto
 scripts/qc.py               QC técnico + folha de contato
 templates/                  exemplo de 30 s, modelo de roteiro longo, job longo, peças dos looks cinema/ledger, telas de app
 sfx/                        whoosh/pop/tick (desligados por padrão)
-assets/proof/               prints opcionais para a chamada (página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto, depoimentos)
+assets/proof/               prints opcionais para a chamada (página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto,/ depoimentos)
 ```
 
 ## Pastas de trabalho
