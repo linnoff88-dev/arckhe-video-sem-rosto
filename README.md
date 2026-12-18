@@ -145,7 +145,7 @@ Peças disponíveis:
 | `cursor_click(t0, t1, x0, y0, x1, y1)` | cursor que anda e clica |
 | `big_card([(texto, t), …])` | cartão amarelo de tela cheia (uma afirmação forte) |
 | `clip(mp4, t, x, y, w, start=, credit=)` | trecho mudo de vídeo oficial, com crédito curto |
-| `offer_page(t)` / `reviews_wall(t, dur)` | print da página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto/ / depoimentos (opcional, em `assets/proof/`) |
+| `offer_page(t)` / `reviews_wall(t, dur)` | print da página do https://linnoff88-dev.github.io/arckhe-video-sem-rosto/guia/ / depoimentos (opcional, em `assets/proof/`) |
 
 No texto: `*palavra*` = destaque (amarelo no escuro, marca-texto no claro), `_palavra_` = destaque secundário.
 
